@@ -1,0 +1,6 @@
+original,n,slots,other,successes,recoverable,direct_successes,path_fails,immediate_risks,feasible_straight
+all,43,42384,41665,14957,43,14921,98,383,43
+budget,14,17531,17181,6229,14,6218,40,153,14
+contact,13,8720,8590,4652,13,4629,31,211,13
+no_endpoint,14,14655,14442,3777,14,3775,20,19,14
+path_budget,2,1478,1452,299,2,299,7,0,2

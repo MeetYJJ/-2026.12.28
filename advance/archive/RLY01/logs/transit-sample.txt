@@ -1,0 +1,7 @@
+2026-12-27T15:05:55Z curve_transit_sample 1900000 1 attempts 8 blocks
+2026-12-27T15:05:56Z curve_transit_sample 1900001 1 attempts 8 blocks
+2026-12-27T15:05:56Z curve_transit_sample 1900002 1 attempts 8 blocks
+2026-12-27T15:05:57Z curve_transit_sample 1900003 1 attempts 8 blocks
+2026-12-27T15:05:57Z curve_transit_sample 1900004 1 attempts 8 blocks
+2026-12-27T15:05:59Z curve_transit_sample 1900005 1 attempts 8 blocks
+PASS 2026-12-27T15:05:59Z curve_transit_sample 72 worlds 66 witnesses 0.20057643505710537 0.0004628115999318286 1 max attempts

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>参考视点与实际收益 · 单步检验</title>
+<link rel="stylesheet" href="choices.css">
+</head>
+<body>
+<header><div class="frame bar">
+<div class="sig"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#134e52"/><circle cx="11" cy="27" r="3" fill="#67dbc4"/><circle cx="20" cy="19" r="3" fill="#67dbc4"/><circle cx="29" cy="13" r="4" fill="#fbb763"/><path d="M6 33H34" fill="none" stroke="#eee" stroke-width="2"/></svg>
+<div><h1>参考视点与实际收益</h1><p>冻结构型与地图 · 单步反事实检验</p></div></div>
+<nav><a href="index.html">三维回放 ↗</a><a href="../index.html">实验报告 ↗</a></nav>
+</div></header>
+<main class="frame">
+<section class="controls">
+<label>按说明性规则定位案例<select id="example"></select></label>
+<label>冻结状态<select id="state"></select></label>
+<label>主方法<select id="algorithm"></select></label>
+<label>同状态对照<select id="other"></select></label>
+<button id="swap" title="交换两种方法">交换 ⇄</button>
+</section>
+<section class="subrow"><div id="metadata">载入本地数据…</div>
+<div class="switcher"><button id="toggle-eye" aria-controls="eyes" aria-pressed="false">三维与光线复核</button><button id="locate">定位当前记录</button></div></section>
+<div id="work" aria-live="polite">
+<div class="comparison" id="comparison"></div>
+<section class="surface" id="eyes" hidden>
+ <div class="row intro"><div><h2>同图决策的观测差异</h2><p>离线反事实检验 · 以原记录为准，评估几何仅用于重投影</p></div>
+ <div class="switcher"><button id="scan-home">全臂</button><button id="scan-tip">视点</button><button id="scan-roi">目标区</button><button id="scan-reset">复位</button></div></div>
+ <p id="optical-status" role="status">读取当前状态的光学参数…</p>
+ <div class="inspect">
+ <div class="eye-3d">
+  <div class="stage" id="stage">
+   <canvas id="ray-scene" tabindex="0" aria-label="视点、臂形与新见区域的三维比较。拖动旋转，滚轮缩放，方向键调整视角。"></canvas>
+   <div id="ray-note"></div><div id="ray-help">拖动旋转　滚轮缩放　双击复位</div>
+  </div>
+  <div class="eye-row">
+   <label><input type="checkbox" id="r-start" checked>当前</label>
+   <label><input type="checkbox" id="r-a" checked>所查候选</label>
+   <label><input type="checkbox" id="r-b" checked>对照首选</label>
+   <label><input type="checkbox" id="r-ref" checked>分配参考</label>
+   <label><input type="checkbox" id="r-cloud" checked>历史测点</label>
+   <label><input type="checkbox" id="r-new" checked>新见体素</label>
+  </div>
+  <div class="balance" id="overlap"></div>
+ </div>
+ <div class="depths">
+   <div class="row"><h2>64 × 48 重算量程</h2><select id="opt-mode" aria-label="相机着色方式">
+    <option value="mark">标出新见射线</option><option value="full">量程色标</option><option value="cells">仅目标区</option></select></div>
+   <div id="images"></div>
+   <p id="ray-readout">点击任意相机像素可在三维图中定位该测线。</p>
+   <div class="eye-note" id="opt-legend"></div>
+ </div>
+ </div>
+ <p class="footnote">三维图显示各候选终态，通行过程另见轨迹回放。量程从光心沿单位射线起算。射线可重复穿过同一体素，实际新增按历史未知体素的并集计数。未走完的动作不生成后续观测。</p>
+</section>
+<div class="panels">
+<section class="surface visual">
+<div class="row"><h2 id="plotTitle">预测与实得</h2>
+<select aria-label="设置横轴" id="metric"><option value="score">横轴　在线分数</option><option value="gap">横轴　已测间隙 / mm</option><option value="error">横轴　参考位置误差 / mm</option><option value="full">横轴　参考姿态误差 / °</option><option value="order">横轴　请求序号</option></select></div>
+<div class="legend"><span class="good">到达有新增</span><span class="empty">到达无新增</span><span class="block">路径失败</span><span class="risk">接触或未认证</span><span class="star">在线选中</span></div>
+<div class="plot"><svg id="chart" role="img" aria-labelledby="plotTitle" viewBox="0 0 780 320"></svg>
+<div id="tip" hidden></div></div>
+<p id="caption"></p>
+</section>
+<section class="surface reading">
+<div class="row"><h2 id="heading">候选检验</h2><button id="best">返回在线选择</button></div>
+<div id="highlight"></div>
+<dl id="terms"></dl>
+<details id="orientation"><summary>相机、参考与十个关节变量</summary><dl id="poses"></dl></details>
+</section>
+</div>
+<section class="surface peers">
+<div class="row"><h2 id="bankTitle">端点合规的主方法候选</h2><select aria-label="候选排序" id="order"><option value="score">在线评分从高到低</option><option value="gain">离线新增从高到低</option><option value="order">请求次序</option></select></div>
+<p id="reasons"></p>
+<div class="tablebox"><table><thead><tr><th>请求</th><th>参考</th><th>送进 mm</th><th>间隙 mm</th><th>合角 °</th><th>最大绳程 mm</th><th>评分</th><th>执行检验</th><th>实见 ROI</th><th>新增 ROI</th></tr></thead><tbody id="candidates"></tbody></table></div>
+</section>
+</div>
+<footer>
+<strong>读图说明</strong>
+<p>图中每点是主方法的一个候选。点击点或表格行可查看误差和十轴构型。已知路径失败、隐藏接触和未取得新图像的候选都记零收益。所有反事实增量仅供事后解释。进入在线地图的只有策略实际完成的观测。两方法分数的量纲可能不同。</p>
+<p>各状态使用同一输入与随机流。随机或逆解方法至多尝试 135 次，未通过端点检查和重复构型不进入散点图。方向法用同一请求库，延后核验的请求不作为已淘汰项。R2 的全库排序可切换至 H0。近限位组为单独给定的静态起点。前八参考图像由当前地图预测。所有坐标在世界系下，以 mm 为单位。</p>
+<details><summary>原始记录核对与计算说明</summary><dl id="files"></dl>
+<a href="../analysis/pose_frames/examples.csv">万向节案例</a> · <a href="../analysis/pose_frames/paired_summary.csv">万向节配对汇总</a> · <a href="../docs/冻结地图与反事实补充方案.md">万向节方案</a> · <a href="../analysis/null_proof/examples.csv">连续弧案例</a> · <a href="../analysis/curve_null/effects.csv">连续弧配对汇总</a> · <a href="../docs/连续弧的位姿扰动和冗余分解.md">连续弧方案</a>
+<p>连续弧案例由对应条件下差值最接近中位数的状态给出，同距时按状态编号排序。万向节案例包括正反方向的极值。按全部状态可直接打开其他记录。案例只展示机制，统计结论以整批配对为准。</p></details>
+</footer>
+</main>
+<script src="poses/index.js"></script><script src="poses/arcs.js"></script>
+<script src="optic.js"></script><script src="recast.js"></script><script src="choices.js"></script>
+</body></html>

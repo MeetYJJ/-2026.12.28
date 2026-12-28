@@ -1,0 +1,56 @@
+key	indexed_links	query
+aa	12	"snake robot" "next-best-view" exploration snake robot autonomous confined exploration view planning robot arm
+ab	7	"snake-like" "next best view" continuum manipulator navigation endoscope unknown task exploration snake-like robot confined robotic arm
+ac	18	"continuum robot" "exploration" unknown environments autonomous navigation vision depth follow leader exploratory planning continuum manipulator
+ad	15	"snake-arm robot" autonomous exploration navigation unknown stereo vision view direction obstacle avoidance visual-guided follow-the-leader
+ae	11	vision navigation "continuum manipulator" unknown environments narrow obstacle camera exploration snake arm guidance
+af	16	蛇形机械臂 末端 视觉 自主探索 未知环境 窄小 空间 连续体 跟随引导 论文 方向
+ba	14	"snake-arm" "exploration" next best view Hyper Redundant Robot Butters confined UCL navigation arm planning exploratory
+bb	13	"continuum robot" "next-best-view" manipulation autonomous view planning robot continuum active exploration
+bc	13	"continuum manipulator" "autonomous" "eye-in-hand" unknown cluttered exploration navigation Xiao Mao depth sensors approach
+bd	10	"Autonomous" "snake-arm" navigation unknown local planning camera obstacle avoidance leader tip direction hyper-redundant manipulators obstacle sense
+be	9	"Reactive Navigation for Continuum" unknown environments approach robot algorithm tip optical
+bf	8	"snake-like robot" "exploration" "view planning" unknown environments active robotic endoscopy perception bronchoscope steerable endoscope navigation lumen depth planning
+bg	19	"hyper-redundant" manipulator autonomous navigation obstacle unknown vision tip follow the leader path depth self exploration snake arm lidar narrow space
+bh	13	"continuum robot" "unknown environments" autonomous navigation tip stereo vision follow leader depth obstacles cable driven
+ca	10	"Depth Estimation-Based Autonomous Navigation" "Qian" continuum tubular depth-based navigation 3736798
+cb	21	endoscopic continuum robots autonomous navigation deepest point center of mass visual navigation tubular spaces soft growing continuum robot depth algorithm mechanical endoscope
+cc	9	"Dexterous obstacle-avoidance motion control of Rope Driven Snake Manipulator" virtual force path bionic tip obstacles path RDSM head
+cd	18	"hyper-redundant" "environment" snake-arm camera autonomous "artificial potential field" confined depth path planning obstacle avoidance
+ce	17	"exploration" "autonomous" tip-mounted sensors cable driven snake-like manipulator depth cameras cluttered space target tip motion planning unknown environments Zhong Wang
+cf	10	"snake-arm" "autonomous navigation" "snake" end-effector depth camera narrow path "navigation" robotic aerospace robot unknown environments
+cg	12	"next best view" "continuum manipulator" NBV cable driven view exploration planning inspection novel snake depth unknown
+ch	17	"continuum manipulator" small space Mao Xiao unknown object cluttered navigation point cloud robot reach approach robot camera
+ci	14	软体 连续体 机械臂 空间 避障 末端相机 蛇形机械臂 引导 选取前进方向 人工势场 前端跟随 未知环境
+da	3	"nearest reliable depth contour" Qian navigation center tube "contour" follow-the-leader camera algorithm
+db	9	"depth contour" endoscope Qian UW few autonomous navigation folds github Qian navigation adaptive depth FTL center camera
+dc	14	"snake-like" "unknown environments" "path planning" snake-arm camera end effector OBSTACLE visual artificial potential field cable-driven hyper-redundant robots path planning local algorithm FTL
+dd	9	"snake manipulator" "artificial potential field" rope-driven obstacle-avoidance head following inspection Wei Wei full text End path direction
+de	15	"snake-arm" confined directional navigation camera perception obstacle extraction how planned using tip unknown robotics paper camera navigation leader-following depth field center direction
+df	12	"unknown" "hyper-redundant" "depth" cable-driven hyper redundant manipulators multiple obstacles RRT-POMDP narrow space SAC SJTU exploration camera next viewpoint autonomous planning
+dg	13	"next-best-view" "continuum robot" endoscope active mapping navigation robotics autonomous view engine colonoscopy field of view next best view 3D map
+dh	13	"snake-like" "next-best-view" manipulator autonomous inspection view endoscope planning mapping motion hyperspace inspection continuous robot inspection camera snake arm nuclear reactor
+ea	0	"continuum robot" "navigation point" "depth contour" Gao control code Qian continuum follow the leader 8th github
+eb	13	"snake-like" "tip follow" end-effector optical flow exploration filiform depth navigation confined snake-arm inspection leader
+ec	20	"snake-arm" unknown domain robot configuration motion control obstacle snake manipulator path planning tube APF telescopic
+ed	8	"hyper-redundant" camera "viewpoint planning" narrow confined robot arm inspection autonomous exploration Jacobian next-best-view
+ee	18	绳驱 蛇形臂 冗余 视觉 未知环境 狭窄空间 前端 方向 运动规划 避障 人工势场 跟随 相机 论文 机器人
+ef	11	"snake robot" "NBV" planning next best view lidar 3D mapping active snake robot arm perception navigation avoiding obstacles
+eg	17	"continuum" "viewpoint" automatic viewing robot continuum NBV eye-in-hand endoscope active visual servoing depth navigation confined spaces trajectory
+eh	11	"Next-Best-View" "hyper-redundant" robot planning reachable exploration inverse kinematics endoscopic manipulation snake-like robot
+fa	5	"Depth Estimation-Based Autonomous Navigation" continuum "Qian" "depth" new South Wales pdf TMECH site:edu.au
+fb	8	"Depth Estimation-Based Autonomous Navigation for Follow-the-Leader" "depth" pdf Xian robot contour
+fc	18	"Sensor-Based Motion Planning for Highly Redundant Kinematic Structures" snake arm manipulator Reznik DOI 1993
+fd	12	"Serpentine" "follow-the-leader" "geometric approach" manipulator feed motion cable local following application body shaft leaders
+fe	15	"snake" "manipulator" "unknown environment" tip navigation endoscopic depth minimal distance artificial potential field target pointing trajectory restricted spaces camera
+ff	14	"狭窄空间" 绳驱 蛇形 臂 探测 视觉导航 超冗余 机器人 跟随 头部 路径规划 主动感知
+fg	7	"robotic" "snake-like" "next best view" NBV planning confined tunnel eye in hand pipe visual navigation active mapping endoscopic navigation robots continuum
+fh	12	"Rope Driven Snake Manipulator" bionic obstacles path heading tip guidance direction mechanism machine theory DOI
+ga	10	"dynamic window approach" "snake-arm" manipulator mobile snake continuum cable driven robot trajectory velocity and clearance in pipe and confined space
+gb	12	"dynamic window approach" "continuum robot" navigation direction collision avoidance arm lumen autonomous FTL
+gc	7	"follow-the-leader" "clearance" "continuum robot" planning camera tip ray steering collision-free robot tube approach depth shape tunnel endoscopic
+gd	1	"maximal clearance" tube obstacle viewing trajectories projected volume robot steering "tentacles" 3D free space camera capsule point cloud autonomous navigation
+ge	19	navigation "steering" 3D capsule point cloud obstacle clearance vector field histogram autonomous safely fly straight trajectory depth camera collision gap selection
+gf	18	dynamic window approach to collision avoidance original Fox Burgard Thrun clearance velocity heading trajectory 1997 pdf
+gg	17	tentacles reactive navigation depth images point clouds 3D tentacle based robot clearance free paths steering evaluation unmanned system robot trajectory libraries
+gh	14	"virtual" "endoscope" autonomous navigation depth-based path "centerline" largest inscribed circle autonomous steering robotic endoscopy largest circle depth camera depth contour

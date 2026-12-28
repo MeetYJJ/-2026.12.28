@@ -1,0 +1,6 @@
+start,candidate,n,success,risk,start_success,start_risk,ds,dr,choice
+R2_00,R2_07,1536,1245,8,831,5,414,3,R2_07
+TBSc_00,TBSc_06,1536,1318,8,1015,8,303,0,TBSc_06
+Q8_00,Q8_04,1536,1152,16,1139,14,13,2,Q8_00
+Contour_00,Contour_06,1536,1139,33,603,21,536,12,Contour_06
+Deep_00,Deep_04,1536,1193,22,1147,20,46,2,Deep_00

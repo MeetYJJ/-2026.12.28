@@ -1,0 +1,3 @@
+make: 进入目录“/home/nvidia/NBV/NBV_Ubuntu2004/advance/swing”
+g++ -std=c++17 -O3 -ffp-contract=off -Wall -Wextra -Wpedantic -Wno-class-memaccess -Iedition -I../archive/WAC01/workarc -I../archive/CUR03/look -I../archive/CUR02/sight -I../archive/STOP01/stop -I../archive/CUR01/curve/overlay -I../archive/F01/baseline -I/usr/include/eigen3 -I/usr/include/jsoncpp -DEIGEN_DONT_PARALLELIZE pilot.cpp -o pilot -ljsoncpp
+make: 离开目录“/home/nvidia/NBV/NBV_Ubuntu2004/advance/swing”

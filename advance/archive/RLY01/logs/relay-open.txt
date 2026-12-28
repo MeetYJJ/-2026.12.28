@@ -1,0 +1,1 @@
+PASS 2026-12-27T21:07:55Z 256 view subsets, earliest possible in open tube 4 [('Serial', 7, 39.182), ('Serial', 8, 42.062), ('Relay', 4, 39.182), ('Relay', 5, 39.182), ('Relay', 6, 39.182), ('Relay', 7, 39.182), ('Relay', 8, 42.062)]

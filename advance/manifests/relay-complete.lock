@@ -1,0 +1,5 @@
+424d03848450400d112fa18698aab55fb85075611ec9b9c423880d1aac062598  manifests/relay-choice.lock
+4efce81777bdf97cdb62dd7aecc4a88e4504b9d34e11d5df01e7c3c3f5598e20  manifests/relay-held.lock
+ec089fe52cee54e0a53097802ffb80c19a7f3b9a4ca844e253c6c85e40dc7aef  manifests/relay-pin-done.lock
+2e824cb2a9dd3dfbbd110174a6cff5b45b9ee8a05dff5be4374c79e51521812d  manifests/relay-plain-done.lock
+de45c52aa35981d4dc537f5d3b15d3e82f33c256ad0e9e268c196ea81575fad9  manifests/relay-test-done.lock

@@ -1,0 +1,24 @@
+PASS 2026-12-27T21:09:49Z predefined thresholds and joint selection
+Traceback (most recent call last):
+  File "relay/check.py", line 87, in <module>
+    if __name__=='__main__':main()
+  File "relay/check.py", line 51, in main
+    inspect_trial(optic,w,control[t],w is pure,True)
+  File "/home/nvidia/NBV/NBV_Ubuntu2004/advance/relay/proof.py", line 99, in inspect_trial
+    status=recheck(out,w['geom'] if independent else None,choice)
+  File "/home/nvidia/NBV/NBV_Ubuntu2004/advance/relay/proof.py", line 39, in recheck
+    assert c.shape==src.shape==(30,144)
+AssertionError
+PASS 2026-12-27T21:10:10Z predefined thresholds and joint selection
+PASS 2026-12-27T21:10:19Z open and solid; geometric and pixel proofs
+2026-12-27T21:10:35Z coil 0 old versions and prefixes checked
+2026-12-27T21:11:00Z coil 7 old versions and prefixes checked
+2026-12-27T21:11:27Z pairport 0 old versions and prefixes checked
+2026-12-27T21:11:42Z pairport 4 old versions and prefixes checked
+2026-12-27T21:12:10Z pairrod 0 old versions and prefixes checked
+2026-12-27T21:12:40Z pairrod 4 old versions and prefixes checked
+2026-12-27T21:12:59Z pairslot 0 old versions and prefixes checked
+2026-12-27T21:13:13Z pairslot 4 old versions and prefixes checked
+2026-12-27T21:13:33Z port 0 old versions and prefixes checked
+2026-12-27T21:13:54Z port 7 old versions and prefixes checked
+PASS 2026-12-27T21:13:54Z {'runs': 310, 'old_matches': 70, 'releases': 10, 'pixels': 476160, 'prefixes': 80, 'hidden_swaps': 36} raw and alignment tests

@@ -1,0 +1,6 @@
+slot,n,candidates,paths_differ,rank,both,changed,ref_changed,plus,minus,old_risk,new_risk,near,useful_relax,near_chosen,act_relax,fallback,noise_changed,h0_r2
+all,768,47137,0,579,616,531,465,241,252,24,19,387,191,9,8,52,621,768
+entry,192,24896,0,191,192,191,159,85,97,13,2,27,5,0,0,0,192,192
+first,192,2535,0,122,126,76,72,38,34,7,7,259,133,6,6,52,127,192
+middle,192,1436,0,74,106,72,61,37,16,1,1,0,0,0,0,0,110,192
+limit,192,18270,0,192,192,192,173,81,105,3,9,101,53,3,2,0,192,192

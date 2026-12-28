@@ -1,0 +1,16 @@
+tag,family,n,common,plus,minus,lost_both,risk_difference
+Dual,all,2400,2204,102,36,58,9
+Dual,coil,1200,1197,1,2,0,0
+Dual,port,1200,1007,101,34,58,9
+Sight,all,2400,2240,0,0,160,0
+Sight,coil,1200,1199,0,0,1,0
+Sight,port,1200,1041,0,0,159,0
+Long,all,2400,2240,0,0,160,0
+Long,coil,1200,1199,0,0,1,0
+Long,port,1200,1041,0,0,159,0
+SameD,all,2400,2111,41,129,119,16
+SameD,coil,1200,1176,0,23,1,1
+SameD,port,1200,935,41,106,118,15
+NoCap,all,2400,2203,103,37,57,9
+NoCap,coil,1200,1197,1,2,0,0
+NoCap,port,1200,1006,102,35,57,9

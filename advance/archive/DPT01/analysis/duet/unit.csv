@@ -1,0 +1,11 @@
+example,line,joint,solo,arc
+misaligned,open,open,open,open
+bend,line,open,open,open
+tangent,open,open,open,open
+wall,line,arc,arc,arc
+empty,open,open,open,open
+ring19,line,joint,open,open
+ring22,line,joint,open,open
+ring24,line,joint,open,open
+ring26,line,open,open,open
+ring27,line,open,open,open

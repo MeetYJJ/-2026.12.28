@@ -1,0 +1,4 @@
+batch,total,risk_with_bridge,interrupted
+curve_transit_dev,2304,4,0
+curve_transit_val,4608,0,0
+curve_transit_test,76800,45,22

@@ -1,0 +1,13 @@
+2026-12-27T21:56:21Z Vertical slot_2802000 {'hidden': 22, 'legacy': 12, 'independent': 24576, 'events': 44, 'cuts': 160}
+2026-12-27T21:57:20Z Vertical rail_2803000 {'hidden': 22, 'legacy': 24, 'independent': 49152, 'events': 88, 'cuts': 302}
+2026-12-27T21:58:15Z Vertical frame_2800000 {'hidden': 22, 'legacy': 36, 'independent': 73728, 'events': 132, 'cuts': 500}
+2026-12-27T21:59:15Z Vertical barred_2801000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 176, 'cuts': 698}
+2026-12-27T21:59:48Z Pair slot_2802000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 220, 'cuts': 860}
+2026-12-27T22:00:29Z Pair rail_2803000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 264, 'cuts': 1002}
+2026-12-27T22:01:02Z Pair frame_2800000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 308, 'cuts': 1200}
+2026-12-27T22:01:38Z Pair barred_2801000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 352, 'cuts': 1398}
+2026-12-27T22:02:10Z Adjust slot_2802000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 396, 'cuts': 1560}
+2026-12-27T22:02:47Z Adjust rail_2803000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 440, 'cuts': 1702}
+2026-12-27T22:03:17Z Adjust frame_2800000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 484, 'cuts': 1900}
+2026-12-27T22:03:52Z Adjust barred_2801000 {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 528, 'cuts': 2098}
+PASS 2026-12-27T22:03:52Z {'hidden': 22, 'legacy': 48, 'independent': 98304, 'events': 528, 'cuts': 2098} closed-loop, shared entry, full and masked rays

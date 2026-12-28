@@ -1,0 +1,17 @@
+key	indexed_links	query
+pa	14	"snake arm" "automatic" navigation "tip" local planning 3D endoscopic steer snake arm obstacle narrow visual sensor inspection robotic guidance self-sensing use SLAM central axis
+pb	14	"snake-arm robot" "autonomous" exploration pathfinding guidance near obstacles depth clearance density camera trajectory unknown environment OCTARM robotic inspection confined space nuclear maintenance
+pc	13	"continuum robot" "autonomous exploration" endoscope visual unknown navigation 3D real-time cable driven filament soft continuum manipulator sensor based path planning in a pipe clearance
+pd	13	"snake" cable-driven "free space" center "tip" autonomous inspection robot fog tunnel obstacle reactive navigation robot snake manipulator multiple sections confined
+pe	19	"continuum" robotic bronchoscope "autonomous navigation" lumen center visual servoing source code sensing cable-driven compact multi-segment control robotic bronchoscopy
+pf	7	"single-port" autonomous navigation bronchoscopic robot cable-driven "centering" vision control continuum robot depth visual servoing lumen closed loop robot navigation open-source steering
+pg	0	"environments" exploration "follow-the-leader" continuum manipulator navigation visual SLAM distal end automatic inspection camera visual trajectory robot navigation FTL tubular Qian UNsw github 2026
+ph	11	"automatic" "snake-like manipulator" "obstacles" unknown environments point cloud cable robot sensor based motion planning shape tip nearest distance autonomous navigation nonmedical unstructured industrial robot
+pi	5	"A Real-Time, Semi-Autonomous Navigation Platform" robotic bronchoscopy "controller" depth image PDF steer soft tip branch steering Qian UNSW Gao
+pj	6	"navigation" "Depth Estimation-Based Autonomous Navigation for Follow-the-Leader Continuum Robots" code version pdf videos supplementary contour algorithm Qian depth reliable contour distance
+pk	12	"Depth" endoscopic FTL "Gao" "Qian" follow the leader UNSW "contour" steering branch lumen target depth estimation robot algorithm camera fin ray center FTL
+pl	7	"Depth" "continuum" "contour" maximum depth "follow-the-leader" branch Gao Qian navigation simulation UNSW closest contour code GitHub autonomous robot
+pm	16	"environments" exploration "follow-the-leader" continuum manipulator navigation visual SLAM distal end automatic inspection camera visual trajectory robot navigation FTL tubular Qian UNsw github 2026
+pn	3	"Collision-free reactive vector field navigation" in "tunnel-like" FENG WU Liao author autonomous robots comparison ICRA 2026
+po	0	"tubular environments" "Liao Wu" GitHub "reactive" continuum snake leader pipeline motion steer depth control site:arxiv.org
+pp	1	site:sites.google.com OR site:github.com OR site:arxiv.org "follow-the-leader" "navigation" "Liao Wu" visual-based FTL and artificial steering safe control lumen

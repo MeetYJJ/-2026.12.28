@@ -1,0 +1,20 @@
+key	indexed_links	query
+hga	12	"snake" "active perception" unknown spaces manipulator exploration peeking through an opening with a camera hyper redundant robot endoscope
+hgb	14	"snake-arm" inspection obstacle avoidance navigation "aperture" autonomous endoscope through holes depth camera manipulation shape planning confined space
+hgc	11	"Active vision" "convex" collision free inspection planned robot through hole uncertainty depth rays active motion planning aperture robot
+hgd	0	"continuum robot" next view active perception endoscope "occlusion" exploring camera view planning end tip autonomous navigation depth unknown space
+hge	10	"aperture" "free space" convex detection opening visibility robot camera "ray" traversable gap certifying obstacle free 3d planning robot depth
+hgf	8	"viewpoint" "serpentine manipulator" viewpoint selection camera uncertainty active perception nuclear inspection autonomous search snake arm
+hgg	10	"continuum robot" active navigation view planning endoscope exploration depth occlusion tip unknown environment camera "best view"
+hgh	12	"collision" "free space" active view planning traversability ray depth images safe motion visible space robot blind spots perceiving through doorway
+hgi	19	"free space" depth rays "safety" planning convex safe regions certified gap navigation obstacle point clouds FASTER flying robot depth image
+hgj	20	"visibility aware" "safety" robot arm unknown environment look before moving opening eye-in-hand field of view peek into unknown space planning
+hgk	11	"active perception" robot arm "safe motion" viewpoint planner next best view occluded unknown obstacles entire robot motion planning inspection along route
+hgl	14	"snake-arm" "autonomous" obstacle avoidance eyes navigation viewpoint inspection using onboard camera "tip" industrial opening gasbag
+hgm	19	"Active Next-Best-View Optimization for Risk-Averse Path Planning" IEEE PDF 2025 depth
+hgn	13	Aerial depth image whole safety volume RAPPIDS reduce pyramids assumption geometry unknown minimum obstacle size authors free space gap planning RAPPIDS pdf
+hgo	10	"Visibility-Aware Motion Planning" vision before motion unknown "mobile manipulator" robot algorithms look before move planning swept volume 2020 extended abstract
+hgp	7	"snake robot" "active perception" camera articulated AUV safe heading inspection Xanthidis next viewpoint approaches sonar unknown arm hull aperture inspection
+hgq	16	"swept volume" "look" "visibility" robot exploration planning motion perception active unseen collision before moving VAMP mobile manipulator Goretkin
+hgr	21	"Visibility-Aware Motion Planning" planning path observing unknown environment swept volume LaValle Kaelbling robot VAMP arm
+hgs	11	"camera" "swept volume" visibility robot "before" arms unknown visibility aware planning view point camera robot arm occlusions manipulation occluded object extraction

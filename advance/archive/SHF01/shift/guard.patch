@@ -1,0 +1,23 @@
+--- audit/prove_arcs.py	2026-12-27 13:50:21.862223293 +0800
++++ shift/verify.py	2026-12-27 16:16:48.658486055 +0800
+@@ -31,9 +31,9 @@
+         print('PASS',stamp(),tested,'witnesses',used,flush=True)
+ def verify_arcs(name):
+     cfg,index=check_all(name)
+-    assert cfg.get('program') in ['continuum/pcc','curve/select','sight/sim','stop/arc'] or 'curve_' in name
++    assert cfg.get('program') in ['continuum/pcc','curve/select','sight/sim','stop/arc','shift/sim'] or 'curve_' in name
+     checked(name)
+-    codes=[digest(k) for k in (C,'audit/arc_guard.cpp','audit/prove_arcs.py')]
++    codes=[digest(k) for k in (C,'audit/arc_guard.cpp','shift/verify.py')]
+     base=Path('data/arc_guard')/name
+     tags=sorted(cfg['methods'])
+     roster={(v['set'],v['id'],v['tag']):v for v in index}
+@@ -54,7 +54,7 @@
+                 for i,w in enumerate(r['scenes']):
+                     entries=[trial(a[i]) for a in records]
+                     names=tags[:];hashes=[f['hash'] for f in ins]
+-                    if r['type'] in ('port','coil') and 'witness' in r:
++                    if r['type'] in ('port','coil','shift') and 'witness' in r:
+                         names.append('reference');hashes.append(x['hash'])
+                         entries.append(dict(path=r['witness']))
+                     try:

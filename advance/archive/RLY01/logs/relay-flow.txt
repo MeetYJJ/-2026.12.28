@@ -1,0 +1,19 @@
+2026-12-27T21:14:42Z frozen RLY_debug 9af82a55503e3614f9d593082ad4fe7896b90739f989df4fc4f4c1bb9ab75877 12
+SCENES 2026-12-27T21:14:44Z curve_relay_debug 5 40 2ed70e2b5a491451b149cdc61da7d80e94bd63b3a0c8e55ac4261cc7d7e9022c
+RUN 2026-12-27T21:14:44Z curve_relay_debug workers 2 committed 0 / 640 lock 0882d3c9ae9abacee1b15e136795f2264e82fb3cfcfcbeccce60c0a6387abaff
+AT 2026-12-27T21:14:54Z 8 / 640 elapsed 9.9 s
+AT 2026-12-27T21:15:42Z 104 / 640 elapsed 58.8 s
+SCENES 2026-12-27T21:20:01Z curve_relay_debug 5 40 2ed70e2b5a491451b149cdc61da7d80e94bd63b3a0c8e55ac4261cc7d7e9022c
+RUN 2026-12-27T21:20:01Z curve_relay_debug workers 2 committed 176 / 640 lock 0882d3c9ae9abacee1b15e136795f2264e82fb3cfcfcbeccce60c0a6387abaff
+AT 2026-12-27T21:20:05Z 184 / 640 elapsed 4.1 s
+AT 2026-12-27T21:20:52Z 272 / 640 elapsed 50.8 s
+AT 2026-12-27T21:21:42Z 352 / 640 elapsed 101.0 s
+AT 2026-12-27T21:22:31Z 448 / 640 elapsed 150.1 s
+AT 2026-12-27T21:23:16Z 528 / 640 elapsed 195.2 s
+AT 2026-12-27T21:24:01Z 600 / 640 elapsed 240.3 s
+DONE 2026-12-27T21:24:25Z curve_relay_debug 640 elapsed 264.23 s
+PASS curve_relay_debug complete 16 methods × 40 = 640
+2026-12-27T21:24:31Z curve_relay_debug aligned 1 of 5 0 releases
+PASS 2026-12-27T21:24:52Z curve_relay_debug 640 records 320 prefixes 40 center certificates 172800 support tests 2.842170943040401e-14 max error
+PASS 2026-12-27T21:25:07Z curve_relay_debug 656 traces 11743 edges 0 unresolved 1.7057650960250008e-13 max tip error
+PASS 2026-12-27T21:25:07Z review/relay_flow/9328c3669b771a 5 old worlds, 16 arms, raw evidence and prefixes

@@ -1,0 +1,1 @@
+{"selection":"D1","steps":[{"change":true,"dr":1,"ds":68,"incumbent":"U5","kept":"U1","n":384,"other":"U1"},{"change":true,"dr":-1,"ds":86,"incumbent":"U1","kept":"D1","n":384,"other":"D1"},{"change":false,"dr":0,"ds":0,"incumbent":"D1","kept":"D1","n":384,"other":"D1B"}]}

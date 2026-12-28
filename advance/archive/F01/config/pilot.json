@@ -1,0 +1,1 @@
+{"batches":{"pilot":{"methods":{"Axial":"Axial","Contour":"Contour","Coverage":"Coverage","Deep":"Deep","H0":"H0","P0":"P0","P3":"P3","Q8":"Q8","Random":"Random","VisualWork":"VisualWork","Work":"Work"},"set":"trial","version":"S00"}},"worlds":{"trial":{"design":[{"counts":[1,2,4,6],"size":4,"start":8000,"type":"matrix","widths":[70,80,94,112]}],"version":"S00"}}}

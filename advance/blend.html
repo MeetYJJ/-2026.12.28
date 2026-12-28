@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工况占比与抵达率 · 蛇形臂主动视觉</title>
+<link rel="stylesheet" href="dashboard/style.css">
+<link rel="stylesheet" href="dashboard/blend.css">
+</head>
+<body>
+<header><div class="wrap top">
+ <a class="brand" href="./index.html"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" fill="#0b5057" rx="10"/><path d="M9 33 L9 26 Q9 19 16 19 H22 Q28 19 28 12" fill="none" stroke="#bff2dc" stroke-width="5"/><circle cx="9" cy="29" r="3.4" fill="#f0fafa"/><circle cx="18" cy="19" r="3.4" fill="#f0fafa"/><path d="M23 11L26 5H30L33 11Z" fill="#ffc86d"/></svg><span>蛇形臂主动视觉<small>工况敏感性</small></span></a>
+ <nav><a href="index.html#compare">回到配对比较</a><a href="viewer/choices.html?case=arc_fk&amp;optics=1">单步与视线</a><a href="#math">计算方法</a><a id="results">原始统计 ↗</a></nav>
+</div></header>
+<main class="wrap">
+<div class="mix-head">
+<div><div class="kicker"><i></i> 连续弧模型　 /　 回顾性分析</div>
+<h1>改变工况占比，结论还成立吗？</h1></div>
+<div class="selectors"><label>试验<select id="study"></select></label>
+<label>方法 A 减方法 B<select id="methods"></select></label></div>
+</div>
+<p role="status" id="notice">正在读取本地配对数据…</p>
+<div id="app" hidden>
+<div id="studyNote"></div>
+<div class="mix-layout">
+<article id="mix-left">
+ <div class="rowtitle"><h2>工况组成</h2><span>相对十二格等权的总变差 <b id="tv"></b></span></div>
+ <div id="presets">
+  <button data-mode="equal">十二格等权</button><button data-mode="except">移去 68 mm 五板</button><button data-mode="sparse">稀疏</button><button data-mode="dense">密集</button><button data-mode="port">仅斜孔</button><button data-mode="coil">仅弯管</button>
+ </div>
+ <div class="cols"><div>宽度 × 数量</div><div>相对权重</div><div>占比</div><div>抵达率差</div><div>对总差的贡献</div></div>
+ <div id="cells"></div>
+ <p class="hint">点宽度只看该格。滑动后自动归一，贡献等于该格占比乘抵达率差。差值与贡献单位均为百分点。</p>
+ <p id="leadcell"></p>
+</article>
+<article id="mix-right">
+ <div class="rowtitle"><h2>配对差与区间</h2><span id="mode"></span></div>
+ <div class="ranges" aria-live="polite"></div>
+ <table id="summary"><thead><tr><th>回合均值</th><th id="A"></th><th id="B"></th><th>差值</th></tr></thead><tbody></tbody></table>
+ <p class="hint">比率差用百分点。风险包括接触和未能证明安全的中止。运动量包含所有提前结束的回合。</p>
+ <div class="mix-tools"><button id="save">导出当前配比 CSV</button><a id="keep">保留此视图 ↗</a></div>
+</article>
+</div>
+<article class="envelope">
+ <div><h2>移动一部分权重</h2>
+ <p>从等权开始，将有限的权重移向差值最小或最大的工况。极值只适用于当前十二格的实测均值。</p></div>
+ <div class="trade"><label for="amount">最多转移 <b id="budget"></b></label>
+ <input id="amount" type="range" min="0" max="91.6666666667" step="any" value="5"></div>
+ <button id="min">查看最小差 <strong></strong></button><button id="max">查看最大差 <strong></strong></button>
+</article>
+<article id="math">
+<h2>计算与边界</h2>
+<div class="explain">
+<div><h3>每格保留相同的配对</h3><p id="cluster"></p><p>方法 A 与 B 在同一母场景内相减，每格求均值。新的总差为十二个均值按非负占比的加权和。总变差等于所有新占比与 1/12 的绝对差之和的一半。</p></div>
+<div><h3>区间随占比一同改变</h3><p>按族分层，以母场景为单位成组重抽 20,000 次，六种工况和两种方法一起抽取。各次按新占比求和，取第 2.5 和 97.5 百分位。跨批比较同时按批次分层。相同的区间端点可能来自零次事件，不能解释为零风险。</p></div>
+<div><h3>适用范围</h3><p>区间只适用于事先给定的占比。查看数据后选格、挑极值或反复尝试得到的区间没有校正选择偏差。此页不改变原试验的判据，也不预测未生成的几何。宽度为名义横向尺寸，数量为隔板数或横杆数。</p></div>
+</div>
+<div class="source"><a id="pairfile">逐例配对</a><a href="dashboard/mix/manifest.json">输入摘要与核对数</a><a href="dashboard/weights.py">数据生成</a><a href="dashboard/remix.js">区间算法</a><a href="docs/连续弧跨批一致性与分布敏感性.md">汇总规则</a></div>
+</article>
+</div>
+</main>
+<footer><div class="wrap">离线查阅　 /　 仅改变十二格的比重，所有控制器和仿真记录保持固定</div></footer>
+<noscript>请允许本地 JavaScript，或直接查看 analysis/results 中的配对表。</noscript>
+<script src="dashboard/mix/index.js"></script>
+<script src="dashboard/remix.js"></script>
+<script src="dashboard/blend.js"></script>
+</body>
+</html>

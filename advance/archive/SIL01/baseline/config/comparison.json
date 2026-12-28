@@ -1,0 +1,5 @@
+{
+  "exact_mm": 2.0, "exact_deg": 2.0, "relax_mm": 20.0, "relax_deg": 15.0,
+  "ik_iterations": 28, "ik_start": 0.115, "ik_damp": 0.055, "ik_trust": 0.30,
+  "random_step": 0.32, "aim_step": 0.32
+}

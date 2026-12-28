@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; object-src 'none'">
+<title>图表与数据索引 · 狭窄空间中的主动观测</title>
+<style>[[CSS]]</style>
+</head>
+<body>
+<header><a class="home" href="[[ROOT]]index.html">← 实验总览</a><span class="brand">蛇形臂主动视觉<span class="sub"> / 论文与数据</span></span>
+<nav><a class="more" href="图表与数据索引.csv">索引 CSV</a>[[XLSX]]<a href="[[ROOT]]viewer/pair.html">回放对照</a></nav></header>
+<div class="grid">
+<aside aria-label="章节与图表检索">
+  <div class="options">
+    <div id="books"></div>
+    <div class="search"><label for="q">检索</label><input id="q" type="search" placeholder="词语、编号、方法或文件名" autocomplete="off"/></div>
+    <div class="filter" aria-label="类型"><button data-t="text">正文</button><button data-t="fig">图</button><button data-t="tab">表</button><button data-t="eq">公式</button></div>
+    <div class="row"><span id="hits" role="status"></span><button id="now">定位当前页</button></div>
+  </div>
+  <nav id="toc" aria-label="搜索结果"></nav>
+</aside>
+<main id="main" tabindex="-1">
+  <div class="tools">
+    <div class="pager"><button id="prev" aria-label="上一页">←</button><form id="jump"><input id="no" aria-label="页码" inputmode="numeric" pattern="[0-9]+"><span id="total"></span></form><button id="next" aria-label="下一页">→</button></div>
+    <span id="views"></span>
+  </div>
+  <article>
+    <div id="meta"></div>
+    <div id="page"></div>
+    <div id="refs"></div>
+    <div class="row" id="follow"></div>
+  </article>
+</main>
+</div>
+<noscript>启用浏览器的 JavaScript 即可离线筛选。也可直接打开同目录下的 PDF 和索引 CSV。</noscript>
+<script id="payload" type="application/json">[[JSON]]</script>
+<script>[[APP]]</script></body></html>
+

@@ -1,0 +1,1 @@
+{"desc":"对称截面的力抵消与离散转动幅度","inputs":{"plane/spec.json":"e66903fc62833e78340bb3203860a36e74a5e364550e61898406e1b264c19965"},"name":"section_law","outputs":{"figures/section_law.png":"6c485361e299d2ca12ca46647d6e1b2996b12db4526b3da2940a0b07c5a3103c","figures/section_law.svg":"02b830a3ff9c152cb273aded9fa59502be309e4b9febe1ee697c0ed5ccfb3768"},"script":"adaptfig.section_law"}

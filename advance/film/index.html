@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双方法回放 · 蛇形臂在狭窄通道中如何选向</title>
+<link rel="stylesheet" href="player.css">
+<script defer src="timeline.js"></script><script defer src="player.js"></script>
+</head>
+<body>
+<header><a class="logo" href="../index.html" aria-label="返回研究首页"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><path d="M5 31h5C22 31 8 7 25 7h8" stroke="#58e5c4" stroke-width="7" fill="none" stroke-linecap="round"/><circle fill="#16293b" r="2" cx="32" cy="7"/><path d="M5 24h4M15 6h-4M22 32h11" stroke="#708998" stroke-width="1.4"/></svg><span>末端视觉研究<small>蛇形臂　／　实验记录</small></span></a>
+<nav><a href="../index.html">研究首页</a><a href="../viewer/pair.html">三维同步回放</a><a href="../viewer/choices.html">选向复算</a><a id="movie" download>下载影片 ↓</a></nav></header>
+<main>
+<section class="intro"><div><p class="hint">配对检验　 /　连续弧模型　 · 　500 × Ø60 mm　 · 　25° 合偏折</p>
+<h1>蛇形臂在狭窄通道中如何选向</h1></div>
+<p>13 组同初态对照 <span>／</span> 443 次仿真测量 <span>／</span> <b id="duration"></b></p></section>
+<div class="grid">
+<section class="play">
+<div class="stage">
+<video id="clip" controls playsinline preload="metadata" aria-label="观察顺序同步的三维剖面演示"></video>
+<img id="still" alt="相应模拟时刻的记录截图" hidden>
+</div>
+<div id="fallback" hidden>当前按观测逐帧查看，点击画面可连续播放。可下载 MP4 查看完整的运动过程。</div>
+<div id="control"><button id="before" aria-label="上一观测">‹</button><span id="frame"></span>
+<input aria-label="按观测步跳转" id="step" type="range" min="0" max="26" value="0" step="1">
+<button id="after" aria-label="下一观测">›</button>
+<select aria-label="回放速度" id="speed"><option value="0.25">0.25 ×</option><option value="0.5">0.5 ×</option><option value="1" selected>1.0 ×</option><option value="1.5">1.5 ×</option><option value="2">2.0 ×</option></select>
+<a class="primary" id="pair">旋转此场景 ↗</a>
+</div>
+<p class="guide">用 ← → 切换观测，空格播放或暂停。剖面仅用于事后复核。影像按观测次数对齐，播放速度与真实时间无关。</p>
+</section>
+<aside><div class="cap"><h2>回放目录</h2><button id="restart">从片头播放</button></div>
+<div id="episodes"></div></aside>
+</div>
+<section id="detail">
+<div class="cap"><div><p class="hint" id="key"></p><h2 id="label"></h2></div><div class="links"><a id="record">本例全帧 ↘</a><a id="download">本段 MP4 ↘</a></div></div>
+<div class="facts">
+<div><h3>两条轨迹的臂头位置 <small>y / mm</small></h3>
+<svg id="path" viewBox="0 0 480 165" role="img" aria-label="臂头轴向坐标逐帧变化，虚线为当前观测"></svg></div>
+<div><h3 id="timing">观测时刻</h3><div class="pan"><table><thead><tr><th>方法</th><th>y / mm</th><th>最大合偏折</th><th>绳程峰值</th><th>已知 ROI 格</th></tr></thead><tbody id="info"></tbody></table></div>
+<p class="note">按测量瞬间取值。点击方法名可看全臂、绳程、候选与规划。接触或未证停止可能发生在最后一次测量之后。</p></div>
+<div><h3>同工况的抵达计数 <small id="whole"></small></h3>
+<div id="bar"></div><div id="parts"></div>
+<p class="note" id="segment"></p></div>
+</div></section>
+<footer><div>同工况按几何类别、障碍数与开口宽度分层。每类结局取编号靠前的案例。总体效应按母场景配对统计，包含未抵达与接触。</div>
+<div class="links"><a href="../analysis/film/selection.csv">选例与分母</a><a href="../analysis/film/steps.csv">逐观测量</a><a href="chapters.csv">章节时间轴</a></div></footer>
+</main></body></html>

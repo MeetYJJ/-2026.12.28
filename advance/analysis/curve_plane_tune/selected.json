@@ -1,0 +1,1 @@
+{"Flow":{"B":9,"D":45,"K":1.2,"a":3600,"b":10,"delta":0,"method":"Flow","options":{"override":{"task":{"fit":{"curve":6,"movement":25,"passes":2}}}}},"Plane":{"B":15,"D":75,"K":1.2,"a":14400,"b":10,"delta":0.5,"method":"Plane","options":{"override":{"task":{"fit":{"curve":6,"movement":25,"passes":2}}}}}}

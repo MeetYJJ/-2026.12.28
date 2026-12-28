@@ -1,0 +1,17 @@
+2026-12-27T14:58:07Z 32 2
+2026-12-27T14:58:37Z 64 9
+2026-12-27T14:59:13Z 96 19
+2026-12-27T14:59:49Z 128 30
+2026-12-27T15:00:24Z 160 39
+2026-12-27T15:00:50Z 192 43
+2026-12-27T15:01:20Z 224 46
+2026-12-27T15:01:55Z 256 51
+2026-12-27T15:02:15Z 288 59
+2026-12-27T15:02:33Z 320 62
+2026-12-27T15:03:05Z 352 68
+2026-12-27T15:03:46Z 384 76
+{'tag': 'Hand', 'near': 68, 'n': 96, 'budget': 8, 'lost': 11, 'legal': 9, 'alternate': 9, 'full6': 36, 'short6': 60, 'full30': 56, 'short30': 76, 'full120': 56, 'short120': 76}
+{'tag': 'Hand', 'near': 80, 'n': 96, 'budget': 24, 'lost': 26, 'legal': 16, 'alternate': 16, 'full6': 96, 'short6': 96, 'full30': 96, 'short30': 96, 'full120': 96, 'short120': 96}
+{'tag': 'UniformHand', 'near': 68, 'n': 96, 'budget': 9, 'lost': 10, 'legal': 9, 'alternate': 9, 'full6': 40, 'short6': 80, 'full30': 92, 'short30': 96, 'full120': 96, 'short120': 96}
+{'tag': 'UniformHand', 'near': 80, 'n': 96, 'budget': 27, 'lost': 29, 'legal': 15, 'alternate': 15, 'full6': 96, 'short6': 96, 'full30': 96, 'short30': 96, 'full120': 96, 'short120': 96}
+PASS 2026-12-27T15:03:46Z 384 replayed 76 first infeasible deadlines

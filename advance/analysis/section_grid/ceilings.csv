@@ -1,0 +1,4 @@
+group,size,fixed,cells,union,reference,without,opposite
+Plane,2400,1561,1652,1782,2254,489,17
+Flow,2400,1656,1732,1874,2254,396,16
+Both,2400,1656,1782,2012,2254,269,27

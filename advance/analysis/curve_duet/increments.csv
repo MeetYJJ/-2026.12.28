@@ -1,0 +1,5 @@
+earlier,later,n,same,deferred,continued,saved,lost,joint
+Solo,Arc,101,69,24,8,0,0,0
+Joint,Solo,103,99,2,2,0,0,28
+Joint,Arc,103,68,25,10,0,0,28
+Line,Joint,123,36,67,20,0,0,0

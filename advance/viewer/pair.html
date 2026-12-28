@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同场景选向对照 · 蛇形臂实验</title>
+<link rel="stylesheet" href="pair.css">
+</head>
+<body>
+<header>
+<div class="row bar">
+ <div class="brand"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#114d55"/><path d="M20 33V25Q20 21 17 18L9 11M20 29V25Q20 21 23 18L31 11" stroke="#e2f9ec" fill="none" stroke-width="4.2" stroke-linecap="round"/><circle cx="9" cy="10" r="4" fill="#62ead3"/><circle cx="31" cy="10" r="4" fill="#f9bb5d"/></svg>
+ <div><h1>同场景选向对照</h1><p>共用几何与起点　·　独立执行和观测</p></div></div>
+ <div class="links"><a href="index.html">完整回放 ↗</a><a href="../index.html">实验报告 ↗</a></div>
+</div>
+</header>
+<main>
+<div class="row choose"><label>场景<select id="scenes" aria-label="选择配对场景"></select></label>
+  <p id="stamp" class="mono"></p><button id="swap">左右互换</button><button id="locate">定位链接</button>
+</div>
+<div class="row views">
+  <span>联动视角</span>
+  <div class="buttons"><button data-view="total">全臂</button><button data-view="tip">臂尖</button><button data-view="top">俯视</button><button data-view="front">迎面</button><button data-view="slice" hidden>入口截面</button></div>
+  <div class="layers">
+  <label><input type="checkbox" data-layer="points" checked>测点</label>
+  <label><input type="checkbox" data-layer="candidate" checked>候选</label>
+  <label><input type="checkbox" data-layer="beam" checked>方向与视锥</label>
+  <label><input type="checkbox" data-layer="path" checked>已走路径</label>
+  <label class="eval"><input type="checkbox" data-layer="truth">真值 · 仅事后评估</label>
+  </div>
+</div>
+<section id="panels"></section>
+<template id="panel">
+  <article>
+  <div class="row tag"><span class="side"></span><select aria-label="选向器"></select><span class="algorithm"></span><b class="status">读取中</b></div>
+  <iframe title="三维机械臂轨迹"></iframe>
+  <div class="figures">
+    <div class="depth"><canvas width="64" height="48" aria-label="末端深度帧"></canvas><small>深度图 · 近处黄</small></div>
+    <div class="numbers">
+     <div class="row"><strong data-id="now">观测帧</strong><a target="_blank" rel="noopener">单项回放 ↗</a></div>
+     <dl>
+      <div><dt>选定动作</dt><dd data-id="move"></dd></div><div><dt>纵深 / mm</dt><dd data-id="y"></dd></div><div><dt>最大合偏角</dt><dd data-id="bend"></dd></div>
+      <div><dt>进给 / mm</dt><dd data-id="feed"></dd></div><div><dt>绳长最大变化</dt><dd data-id="spool"></dd></div><div><dt>累计新增 ROI</dt><dd data-id="gain"></dd></div>
+     </dl>
+    </div>
+  </div>
+  </article>
+</template>
+<section class="time">
+ <div class="row">
+  <button id="play" class="play">▶ 播放</button>
+  <button id="prev" aria-label="上一帧">‹</button><button id="next" aria-label="下一帧">›</button>
+  <div class="rail"><input id="cursor" type="range" min="0" value="0" max="1" aria-label="共用回放时间轴"><i id="pin" hidden></i></div>
+  <span id="clock">—</span>
+  <button id="fork">首次分歧</button></div>
+ <div class="row explain"><span id="help" role="status">正在读取本地日志</span><span>拖动旋转　滚轮缩放　Shift 拖动平移</span></div>
+</section>
+<p class="note">时间轴按同一轮动作同步，提前停止的一侧保持末态。首次分歧按已执行的关节与支座指令、路径中继或图像屏蔽判定。各侧按自己的观测更新地图。画面按关节角和支座进给插值，轨迹终点取最后安全位置。数值为模型内仿真量，回放速度仅供演示。</p>
+</main>
+<script src="catalog.js"></script><script src="adhoc.js"></script><script src="pair.js"></script>
+</body></html>
+

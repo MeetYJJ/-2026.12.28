@@ -1,0 +1,7 @@
+tag,n,delta_s,delta_r,score,threshold
+Cover,768,0,-77,449,1
+CoverFixed,768,0,-76,447,1
+Late,768,0,-8,311,1
+MaxRay,768,0,-93,481,1
+R2,768,0,0,295,0
+RayFixed,768,-4,-93,477,1

@@ -1,0 +1,17 @@
+metric,pattern,cases
+risk,0000,2392
+risk,0100,1
+risk,1010,3
+risk,1111,4
+success,0000,154
+success,0001,3
+success,0010,3
+success,0011,4
+success,0101,3
+success,0110,1
+success,0111,5
+success,1010,2
+success,1011,1
+success,1100,1
+success,1110,1
+success,1111,2222

@@ -1,0 +1,2 @@
+run,id,idx,tag,tick,y,radius,returns,levels,visited,margin,file,sha
+stop_free_arc,matrix_963036,4,ArcCover,17,235.6782556589876,18.52,55296,3,28,0.47430260431703175,data/stop_free_arc/parts/stop_free/matrix_963036/ArcCover.json.gz,4cd18528508ff95bbac13e1d5e01c1e4481f476f50a6aa16bde669c3b8ad5c3d

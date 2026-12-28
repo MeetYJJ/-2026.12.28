@@ -1,0 +1,7 @@
+2026-12-27T18:35:14Z misaligned 550 23.0525 [True, False, False] {'depth': 5, 'leaves': 22, 'nodes': 33, 'open': [0.381875, 0.088125], 'reason': 'free_line'} None
+2026-12-27T18:35:14Z bend 149 26.076 [True, True, False] {'depth': 6, 'leaves': 34, 'nodes': 45, 'reason': 'covered'} {'depth': 8, 'leaves': 13, 'nodes': 22, 'reason': 'depth_limit'}
+2026-12-27T18:35:14Z tangent 76 28.5 [True, False, False] {'depth': 0, 'leaves': 0, 'nodes': 1, 'open': [0, 0], 'reason': 'free_line'} None
+2026-12-27T18:35:14Z wall 1225 1.93998 [True, True, True] {'depth': 1, 'leaves': 4, 'nodes': 5, 'reason': 'covered'} {'depth': 2, 'leaves': 16, 'nodes': 21, 'reason': 'covered'}
+2026-12-27T18:35:14Z empty 0 inf [False, False, False] {'depth': 0, 'leaves': 0, 'nodes': 1, 'open': [0, 0], 'reason': 'free_line'} None
+PASS 2026-12-27T18:35:20Z certificate re-evaluation, independent lines 11712
+PASS 2026-12-27T18:38:43Z 168 episodes 56 expanded 108 prefixes 25 early 72 archived identical 56 hidden checks

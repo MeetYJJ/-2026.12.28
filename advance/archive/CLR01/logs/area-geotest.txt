@@ -1,0 +1,55 @@
+Traceback (most recent call last):
+  File "area/geometry.py", line 58, in <module>
+    check_slots('area_sample')
+  File "area/geometry.py", line 44, in check_slots
+    validate(g)
+  File "area/geometry.py", line 31, in validate
+    assert abs(diam-p['gap'])<1.e-9
+AssertionError
+2026-12-27T13:55:03Z area_sample slot 1670000 1 attempts 6 blocks
+2026-12-27T13:55:03Z area_sample slot 1670001 1 attempts 6 blocks
+2026-12-27T13:55:04Z area_sample slot 1670002 3 attempts 6 blocks
+2026-12-27T13:55:04Z area_sample slot 1670003 1 attempts 6 blocks
+2026-12-27T13:55:04Z area_sample slot 1670004 3 attempts 6 blocks
+2026-12-27T13:55:05Z area_sample slot 1670005 2 attempts 6 blocks
+2026-12-27T13:55:05Z area_sample slot 1670006 1 attempts 6 blocks
+2026-12-27T13:55:05Z area_sample slot 1670007 2 attempts 6 blocks
+2026-12-27T13:55:05Z area_sample slot 1670008 1 attempts 6 blocks
+2026-12-27T13:55:06Z area_sample slot 1670009 2 attempts 6 blocks
+2026-12-27T13:55:06Z area_sample slot 1670010 2 attempts 6 blocks
+2026-12-27T13:55:06Z area_sample slot 1670011 2 attempts 6 blocks
+Traceback (most recent call last):
+  File "area/geometry.py", line 67, in <module>
+    check_slots('area_sample')
+  File "area/geometry.py", line 53, in check_slots
+    validate(g)
+  File "area/geometry.py", line 36, in validate
+    assert np.max(np.abs(np.array(rail['h'])-rail['c']-z*p['length']))<1.e-9
+TypeError: can't multiply sequence by non-int of type 'float'
+2026-12-27T13:55:17Z area_sample slot 1670000 1 attempts 6 blocks
+2026-12-27T13:55:17Z area_sample slot 1670001 1 attempts 6 blocks
+2026-12-27T13:55:17Z area_sample slot 1670002 3 attempts 6 blocks
+2026-12-27T13:55:18Z area_sample slot 1670003 1 attempts 6 blocks
+2026-12-27T13:55:18Z area_sample slot 1670004 3 attempts 6 blocks
+2026-12-27T13:55:18Z area_sample slot 1670005 2 attempts 6 blocks
+2026-12-27T13:55:18Z area_sample slot 1670006 1 attempts 6 blocks
+2026-12-27T13:55:18Z area_sample slot 1670007 2 attempts 6 blocks
+2026-12-27T13:55:19Z area_sample slot 1670008 1 attempts 6 blocks
+2026-12-27T13:55:19Z area_sample slot 1670009 2 attempts 6 blocks
+2026-12-27T13:55:19Z area_sample slot 1670010 2 attempts 6 blocks
+2026-12-27T13:55:19Z area_sample slot 1670011 2 attempts 6 blocks
+2026-12-27T13:55:20Z area_sample rail 1671000 2 attempts 4 blocks
+2026-12-27T13:55:20Z area_sample rail 1671001 1 attempts 6 blocks
+2026-12-27T13:55:20Z area_sample rail 1671002 3 attempts 6 blocks
+2026-12-27T13:55:20Z area_sample rail 1671003 1 attempts 5 blocks
+2026-12-27T13:55:20Z area_sample rail 1671004 3 attempts 6 blocks
+2026-12-27T13:55:21Z area_sample rail 1671005 1 attempts 5 blocks
+2026-12-27T13:55:21Z area_sample rail 1671006 2 attempts 6 blocks
+2026-12-27T13:55:21Z area_sample rail 1671007 2 attempts 6 blocks
+2026-12-27T13:55:21Z area_sample rail 1671008 1 attempts 6 blocks
+2026-12-27T13:55:21Z area_sample rail 1671009 1 attempts 6 blocks
+2026-12-27T13:55:21Z area_sample rail 1671010 3 attempts 6 blocks
+2026-12-27T13:55:22Z area_sample rail 1671011 6 attempts 6 blocks
+2026-12-27T13:55:22Z slot 72 mean/worst attempts 1.75 3 axial blocks 72 low 0.200009566599534 min y 310.59487628470174
+2026-12-27T13:55:22Z rail 72 mean/worst attempts 2.1666666666666665 6 axial blocks 68 low 0.2000112696850333 min y 311.79627466337257
+PASS 2026-12-27T13:55:22Z area_sample 144 witnesses, regenerated

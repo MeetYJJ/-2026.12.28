@@ -1,0 +1,5 @@
+family,factor,n,equal,close,same,same_roi,changes,median
+slim,count,300,0,0,0,0,0,2306.5
+slim,width,600,0,0,0,0,0,178.0
+weave,count,300,0,0,0,0,0,434.0
+weave,width,600,0,0,0,0,0,3047.0

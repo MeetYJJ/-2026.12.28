@@ -1,0 +1,16 @@
+tag,section,n,success,risk,criterion
+Arc,rods,432,432,0,432
+Field,rods,432,425,7,411
+Flat,rods,432,432,0,432
+Lift,rods,432,432,0,432
+Track,rods,432,432,0,432
+Arc,open,48,48,0,48
+Field,open,48,48,0,48
+Flat,open,48,48,0,48
+Lift,open,48,48,0,48
+Track,open,48,48,0,48
+Arc,closed,48,0,0,0
+Field,closed,48,0,0,0
+Flat,closed,48,0,0,0
+Lift,closed,48,0,0,0
+Track,closed,48,0,0,0

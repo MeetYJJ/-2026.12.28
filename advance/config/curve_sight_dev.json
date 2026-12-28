@@ -1,0 +1,1 @@
+{"batches":{"curve_sight_dev":{"methods":{"Sight":{"beta":2,"far":false,"feed":12,"look":80,"method":"Sight","options":{"override":{"task":{"fit":{"curve":6,"movement":25,"passes":2}}}},"weight":0.5}},"program":"sight/sim","set":"curve_dev","version":"CUR02"}},"worlds":{}}

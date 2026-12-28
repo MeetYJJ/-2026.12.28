@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一次换向能改变什么 · 蛇形臂实验</title>
+<link rel="stylesheet" href="dashboard/style.css"><link rel="stylesheet" href="dashboard/branch.css">
+</head>
+<body>
+<header><div class="wrap top">
+ <a class="brand" href="./index.html"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#114d55"/><path d="M9 27H14Q21 27 21 19V10M21 19Q21 13 30 13" stroke="#a1e4d4" stroke-width="4" fill="none"/><circle cx="30" cy="13" r="3.5" fill="#f4b756"/></svg><span>蛇形臂实验 <small>失败分析</small></span></a>
+ <nav><a href="index.html">实验首页</a><a href="#decisions">替代动作</a><a href="#memory">历史交叉</a><a href="viewer/pair.html?scene=constricted">三维回放 ↗</a></nav>
+</div></header>
+<main class="wrap">
+ <section class="heading">
+  <div><div class="kicker"><i></i> 事后复核　/　万向节模型　/　原 R2 未抵达组</div>
+   <h1>一次换向能改变什么</h1>
+   <p>在原轨迹的任一决策拍替换一个动作，之后仍由 R2 选向。比较同一张深度图下各条分支的结局。后续结果只用于事后分析，在线程序无法提前看到。</p>
+  </div>
+  <dl class="counts"><div><dt>失败回合</dt><dd>43</dd></div><div><dt>决策拍</dt><dd>735</dd></div><div><dt>替代动作</dt><dd>41,665</dd></div></dl>
+ </section>
+ <section class="card chooser" aria-label="选择一个失败回合">
+  <div class="forms">
+   <label>原轨迹<select id="trial" aria-label="选择一个失败回合"></select></label>
+   <div class="stepbuttons"><button id="prev" title="前一个回合" aria-label="前一个回合">←</button><button id="next" title="后一个回合" aria-label="后一个回合">→</button></div>
+   <label>第几次决策<select id="time"></select></label>
+   <button id="toLast">跳到最后可挽回的一拍</button>
+   <button id="bookmark">定位链接</button>
+  </div>
+  <div class="topline"><strong id="message" aria-live="polite"></strong><small>滚动或点击拍号 · 从 0 起</small></div>
+  <div id="axis" class="strip"></div>
+  <div class="tray"><span><i></i>有挽回，颜色越深占比越高</span><span><i class="empty"></i>无成功替代</span><span><i class="no"></i>无替代动作</span><span id="current"></span></div>
+ </section>
+ <section id="decisions">
+  <div class="section-title"><h2>同一观测下的候选</h2><a id="raw" href="#decisions">该拍原始记录 ↗</a></div>
+  <div class="reading">
+   <div class="card">
+    <div class="topline"><h3>方向图</h3><small>横向 / 纵向　·　已过端点检查</small></div>
+    <div id="maps"></div>
+    <div class="tray"><span><i></i>抵达</span><span><i class="risk"></i>接触或未证</span><span><i class="stop"></i>其他失败</span><span><i class="prior"></i>原选择</span></div>
+    <p class="hint">每个圆点对应一个候选。位置为申请的 X、Z 方向比。零送进时用 22 mm 作为横移换算长度。点距不表示实际移动距离。选择圆点或下表行查看分支。</p>
+   </div>
+   <aside class="card">
+    <div class="topline"><h3 id="slotLabel"></h3><span id="out"></span></div>
+    <dl id="record" class="record"></dl>
+    <div class="links"><a class="btn" href="#" id="playBranch">并排回放 ↗</a><a href="#memory" id="memoryLink">查看再会状态 ↓</a></div>
+    <label for="regen">在 advance 目录重放该选择</label><input id="regen" readonly aria-label="重新执行命令，点击全选">
+   </aside>
+  </div>
+  <div class="card tablecard">
+   <div class="topline wraprow"><strong id="listTitle"></strong><div class="filters">
+    <select id="show" aria-label="按结局筛选"><option value="">全部分支</option><option value="pass">仅抵达</option><option value="risk">发生风险</option><option value="join">与原轨迹再会</option><option value="play">有并排回放</option></select>
+    <select id="sort" aria-label="排序依据"><option value="rank">原评分顺序</option><option value="next_gain">下帧新增优先</option><option value="net_gain">全部新增优先</option><option value="y">终止纵坐标优先</option><option value="slot">槽号升序</option></select>
+   </div></div>
+   <div class="tabscroll"><table><thead><tr><th>名次</th><th>槽号</th><th>原评分</th><th>送进 mm</th><th>端点间隙 mm</th><th>下帧新增</th><th>全部新增</th><th>末坐标 mm</th><th>最终结局</th><th>回放</th></tr></thead><tbody id="outcomes"></tbody></table></div>
+   <p class="hint">下帧、全部新增均指 ROI 的新观测格数，以该拍已见数为起点。未取得下一帧计零。排序仅用于浏览。无合规端点的拍也保留在上方时间轴内。</p>
+  </div>
+ </section>
+ <section id="memory">
+  <div class="section-title"><h2>相同构型，不同历史</h2><a href="docs/同构型再会及记忆分解.md">试验定义 ↗</a></div>
+  <div class="card tester">
+   <p>两条轨迹先分开，再在同一时刻回到几乎相同的关节角和支座位置。固定当时的物理姿态，把四类记忆分别取自原轨迹 A 或替代轨迹 B。所有组合都重新感知当前帧并继续执行。混合记忆可能无法沿单条真实路径产生。</p>
+   <div class="joinform">
+    <label>再会样本<select id="meet"></select></label>
+    <label>固定物理状态<select id="position"><option value="0">A · 原轨迹</option><option value="1">B · 替代轨迹</option></select></label>
+    <a id="samePair" href="#">查看再会时刻 ↗</a>
+   </div>
+   <div id="joins"></div>
+   <div class="mixside">
+    <div>
+     <div class="mixlabel"><strong>四类历史</strong><div class="stepbuttons"><button id="allA">全 A</button><button id="allB">全 B</button></div></div>
+     <div id="switches"></div>
+    </div>
+    <div><div class="mixlabel"><strong>全部 16 种组合</strong><small>上行标记依次为 M、V、T、U</small></div><div id="bits"></div></div>
+    <div><div class="mixlabel"><strong>所选组合</strong><span id="ending"></span></div><dl id="conclusion" class="record"></dl></div>
+   </div>
+   <p class="hint">每格下行为该组合的最终结果。A、B 取自同一对记录。固定 A 并取全 A，或固定 B 并取全 B，均已在所有非计时字段上核对原始后缀。</p>
+  </div>
+ </section>
+ <div class="notes">
+  <p>所有 43 个回合对应 32 个母场景。每个拍号的选择共享同一段历史，不能作为独立场景相加。三维目录包含每个失败回合最后一次可恢复时的最高分可恢复槽，以及全部 149 组再会。其他替代动作可用对应命令另行生成完整回放。</p>
+  <p><a href="analysis/redirect/actions.csv.gz">全部动作表</a>　<a href="analysis/redirect/timing.csv">逐回合统计</a>　<a href="analysis/rejoin/cross.csv.gz">记忆交叉记录</a>　<a href="docs/失效与单次转向复核.md">替换方法</a></p>
+ </div>
+</main>
+<footer>60 mm 蛇形臂　/　事后干预不计入正式抵达率</footer>
+<script src="dashboard/recovery-data.js"></script><script src="dashboard/branch.js"></script>
+</body>
+</html>

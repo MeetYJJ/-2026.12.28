@@ -1,0 +1,16 @@
+key	indexed_links	query
+rtcomb	10	"continuum robot" "active vision" camera motion field of view occlusion autonomous exploration camera robot snake arm void inspection next best view // snake arm manipulator continuous robot "viewpoint planning" camera exploration inspection active vision redundant arm field of view continuum manipulator camera shape sensing occluded // "snake arm" inspection active perception path planning "next best view" robot mapping exploration occlusion narrow
+rtq0	6	"continuum robots" "view planning" inspection camera viewpoint inspection narrow confined spaces endoscopic planning
+rtq1	13	"continuum robot" "next-best-view" active vision inspection exploration
+rtq2	10	"snake-like manipulator" "active vision" autonomous inspection field of view snake arm occlusion
+rtq3	7	"snake robot" "viewpoint planning" active perception pose selection robot occlusion inspection
+rtq4	14	"continuum robot" robot inspection "field of view" 3D mapping snake camera active scene exploration
+rtr0	14	"continuum parallel" "inspection planning" IRIS coverage unknown environment robot obstacle
+rtr1	6	site:arxiv.org continuum robot active endoscope "inspection planning" points interest coverage camera occlusion IRIS
+rtr2	11	site:pubmed.ncbi.nlm.nih.gov continuum robot camera autonomous inspection endoscopy "occluded" exploration motion
+rtr3	6	"蛇形机械臂" "主动视觉" 自主 观察点 狭窄空间 路径规划 视点规划 绳驱
+rtr4	8	site:patents.google.com 连续体机器人 狭窄空间 视点选择 视点规划 主动观测 机械臂 移动内窥镜
+retE0	9	"Navigation strategy for robotic soft endoscope intervention" doi cavity detecting Yun authors 2020
+retE1	9	"cavity center" "soft endoscope" robotic soft endoscope occluded auto-orienting strategy navigation centroid algorithm occlusion Bian
+retE2	7	"cavity center" robotic endoscope navigation strategy extraction algorithm occlusions automatic oriented soft endoscope FTL continual steering pdf
+

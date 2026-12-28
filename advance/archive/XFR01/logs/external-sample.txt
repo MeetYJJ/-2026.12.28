@@ -1,0 +1,17 @@
+2026-12-27T16:54:18Z curve_external_sample blindslot_2180000 1 attempts 8 blocks
+2026-12-27T16:54:18Z curve_external_sample blindslot_2180001 1 attempts 8 blocks
+2026-12-27T16:54:19Z curve_external_sample blindslot_2180002 1 attempts 8 blocks
+2026-12-27T16:54:19Z curve_external_sample blindslot_2180003 1 attempts 8 blocks
+2026-12-27T16:54:19Z curve_external_sample blindslot_2180004 1 attempts 8 blocks
+2026-12-27T16:54:20Z curve_external_sample blindslot_2180005 1 attempts 6 blocks
+2026-12-27T16:54:20Z curve_external_sample blindslot_2180006 1 attempts 8 blocks
+2026-12-27T16:54:21Z curve_external_sample blindslot_2180007 1 attempts 8 blocks
+2026-12-27T16:54:21Z curve_external_sample blindrod_2190000 1 attempts 6 blocks
+2026-12-27T16:54:21Z curve_external_sample blindrod_2190001 1 attempts 8 blocks
+2026-12-27T16:54:21Z curve_external_sample blindrod_2190002 1 attempts 8 blocks
+2026-12-27T16:54:22Z curve_external_sample blindrod_2190003 1 attempts 8 blocks
+2026-12-27T16:54:22Z curve_external_sample blindrod_2190004 1 attempts 8 blocks
+2026-12-27T16:54:22Z curve_external_sample blindrod_2190005 1 attempts 8 blocks
+2026-12-27T16:54:22Z curve_external_sample blindrod_2190006 1 attempts 8 blocks
+2026-12-27T16:54:23Z curve_external_sample blindrod_2190007 1 attempts 5 blocks
+PASS 2026-12-27T16:54:23Z curve_external_sample 160 worlds and witnesses 0.20013865790149593 2.831629142801579e-05 1 max attempts

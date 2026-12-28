@@ -1,0 +1,1 @@
+{"Dual":{"beta":2,"cap_mm":20,"feed":12,"long_mm":128,"look":80,"loss":0.5,"method":"Dual","options":{"override":{"task":{"fit":{"curve":6,"movement":25,"passes":2}}}}},"Long":{"beta":2,"feed":12,"look":80,"method":"R2","options":{"override":{"task":{"fit":{"curve":6,"movement":25,"passes":2}}}}}}

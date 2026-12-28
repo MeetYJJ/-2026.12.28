@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>蛇形臂主动选向 · 三维回放</title><link rel="stylesheet" href="viewer.css"></head>
+<body>
+<header><div class="bar"><div class="brand">
+<svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0f5560"/><path d="M8 30H17Q24 30 21 23L18 17Q15 10 23 10H30" stroke="#e5f6ea" fill="none" stroke-width="4.5" stroke-linecap="round"/><circle cx="31" cy="10" r="4.4" fill="#fcb44e"/><circle cx="8" cy="30" r="2.4" fill="#5eeacf"/></svg>
+<div><h1>蛇形臂主动选向</h1><span>离线仿真回放 · 深度观测与全臂运动</span></div></div>
+<div class="hardware">500 mm 全长 <i></i> Ø 60 mm <i></i> 25° 合偏折上限</div>
+<div class="nav"><button id="link" title="把当前场景和方法写入浏览器地址栏">定位此帧</button><a id="duet" href="pair.html">并排对照 ↗</a><a href="choices.html">单步检验 ↗</a><a href="../index.html">实验报告 ↗</a></div></div></header>
+<main>
+<div class="chooser">
+<label><span>01　场景</span><select id="case"></select></label>
+<label><span>02　选向方法</span><select id="law"></select></label>
+<div class="tags"><b id="version"></b><div id="geometry"></div></div>
+<div class="outcome"><span>回合结果</span><strong id="result">正在加载</strong></div>
+</div>
+<div class="layout">
+<section class="viewport">
+<div class="stage" id="stage">
+<canvas id="scene" tabindex="0" aria-label="三维透视场景，可用鼠标拖动旋转，按住 Shift 拖动平移"></canvas>
+<div class="overlay"><div id="live"><i></i> <span id="activity">读取轨迹</span></div>
+<div class="views"><button id="total">全臂</button><button id="tip">臂尖</button><button id="top">俯视</button><button id="front">迎面</button><button id="slice" hidden>入口截面</button><button id="home" title="重置视图">↺</button><button id="expand" title="全屏">⛶</button></div></div>
+<div class="notice" id="notice" hidden>隐藏几何仅供评估，未输入选向器</div>
+<div class="guide">拖动旋转　滚轮缩放　Shift 拖动平移</div>
+<span id="units">mm</span>
+<div id="loading">正在核对并读取本地记录</div>
+</div>
+<div class="timepad">
+<div class="controls">
+<button id="play">▶ 播放</button><button id="prev" title="上一帧">‹</button><button id="next" title="下一帧">›</button>
+<div class="strip"><input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="回放时间"><div id="ticks"></div></div>
+<b id="position"></b><select id="speed" aria-label="回放速度"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+</div>
+<div id="layers"></div></div>
+</section>
+<aside><div class="tabs" role="tablist"><button data-tab="eye">末端视觉</button><button data-tab="body">臂身约束</button><button data-tab="choices">决策记录</button></div>
+<div id="eye" class="panel">
+<div class="pair"><h2>相机量程</h2><small id="frame"></small></div>
+<canvas id="image" width="64" height="48" aria-label="本帧相机深度图"></canvas>
+<div class="scale"><span>0</span><div></div><span>600 mm</span></div>
+<p class="hint" id="depthnote">黑色为无效回波，颜色表示沿射线量程。</p>
+<div class="pair"><h2>目标区可见进度</h2><b id="percent"></b></div>
+<div class="meter"><i id="initial"></i><i id="more"></i><i id="delta"></i></div>
+<dl id="observe"></dl>
+</div>
+<div id="body" class="panel" hidden><div class="pair"><h2>合偏折角</h2><small>每节 ≤ 25°</small></div><div id="joints"></div>
+<div class="pair"><h2>累计绳长变化</h2><small>范围 ±16 mm</small></div>
+<canvas id="cables" width="580" height="240"></canvas>
+<p class="hint">每组四条绳。正值为放长，负值为缩短。</p>
+<dl id="shape"></dl></div>
+<div id="choices" class="panel" hidden><h2>本步选向</h2><dl id="action"></dl><div class="pair"><h2>请求与筛选</h2><small>次</small></div><div id="reject"></div><p id="why"></p></div>
+</aside>
+</div>
+<div class="footline"><span id="provenance"></span><span>← → 逐帧　空格 播放 / 暂停　R 重置视角</span></div>
+<section id="proof" class="readout" hidden aria-label="判停的局部方向证据">
+ <div class="caption"><div><h2 id="proof-title">方向格和已测点</h2><p id="proof-desc"></p></div>
+ <div class="inspect"><button id="tight-cell">最小余量</button><button id="pair-cell">双测点格</button></div></div>
+ <div class="proof-layout">
+  <canvas id="angle-disk" width="680" height="612" aria-label="平均斜率盘，点按格子选择"></canvas>
+  <div class="proof-mid">
+   <div class="pair"><h2 id="cell-name"></h2><output id="cell-n"></output></div>
+   <input type="range" min="0" step="1" value="0" id="cell-index" aria-label="逐格检查">
+   <dl id="cell-table"></dl>
+  </div>
+  <div class="proof-right">
+   <h2>上界与判停阈值</h2>
+   <p class="proof-big"><b id="cell-U"></b> <span>/ 28.5 mm</span></p>
+   <div class="proof-scale"><i id="upper-bar"></i></div>
+   <p id="proof-fact"></p><p id="proof-caveat"></p>
+  </div>
+ </div>
+</section>
+<section class="readout"><div class="caption"><div><h2>候选与观测位姿</h2><p id="explanation"></p></div>
+<div class="inspect"><select id="which" aria-label="查看候选"><option value="candidate">已检查端点</option><option value="ref">前沿参考视点</option><option value="skipped">延后检查</option></select>
+<button id="unmark">取消高亮</button></div></div>
+<div class="tablebox"><table><thead id="tablehead"></thead><tbody id="tablebody"></tbody></table></div>
+<div class="below"><span id="tablehint"></span><button id="save">导出当前回放 JSON ↓</button></div></section>
+<details class="audit"><summary>数据来源、运动插值与图例说明</summary>
+<p>界面按第 1 帧起计，记录中的 tick 从 0 起。定位链接沿用原始 tick。候选槽号按原始 order 从 0 起，排序名次从 1 起。并排查看时按同一动作预算同步，回合结束后保持末态。</p>
+<p>回放在本机加载已核对的记录。深度预览按 0.02 mm 量化，保留无效像素。自由与已占体素根据到当前帧的测量逐步累积，已测点按物理坐标单独显示。密集图层仅做显示抽稀。前沿指自由与未知相邻的体素，前沿参考只在使用该生成器的方法中显示。橙色箭头从末端球心出发，表示拟议方向，原算法直接送进时则指向候选球心，实体以球心轨迹和关节量为准。</p>
+<p>时间轴的小刻度为观测时刻，橙色为原地换视点。帧间根据日志中的指令与绕行点，在关节坐标和支座送进量上分段线性插值。碰撞时只显示到已认证的最后安全位置。回放速度用于演示，不能代表实机速度。杆节颜色和引导环用于识别关节。相机射线束为视锥示意，按视场比例缩短。真实障碍默认隐藏，打开后仅供查错。</p>
+<dl id="audit"></dl></details>
+<footer>本地实验档案　/　毫米 · 度 · 毫秒　/　所有图层均由仿真记录生成</footer>
+</main>
+<script src="catalog.js"></script><script src="adhoc.js"></script><script src="view.js"></script>
+</body></html>

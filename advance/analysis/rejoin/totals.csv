@@ -1,0 +1,5 @@
+group,n,cases,families,alone_M,alone_M_cases,necessary_M,necessary_M_cases,act_M,act_M_cases,sole_M,sole_M_cases,alone_V,alone_V_cases,necessary_V,necessary_V_cases,act_V,act_V_cases,sole_V,sole_V_cases,alone_T,alone_T_cases,necessary_T,necessary_T_cases,act_T,act_T_cases,sole_T,sole_T_cases,alone_U,alone_U_cases,necessary_U,necessary_U_cases,act_U,act_U_cases,sole_U,sole_U_cases,changed,changed_cases,physical_slot,physical_slot_cases,physical_result,physical_result_cases,physical_status,physical_status_cases,drops,drops_cases,min1,min2,min3,min4,min5
+all,149,37,28,6,4,2,2,4,4,2,2,2,1,3,2,13,8,12,8,29,18,20,10,12,9,12,9,7,7,3,3,18,15,23,18,43,26,0,0,0,0,0,0,4,4,36,2,0,0,111
+ok,34,18,16,6,4,2,2,2,2,0,0,2,1,3,2,3,2,3,2,26,16,20,10,6,3,6,3,6,6,3,3,7,6,9,8,16,9,0,0,0,0,0,0,0,0,32,2,0,0,0
+changed,43,26,21,2,1,0,0,3,3,2,2,2,1,3,2,12,8,12,8,13,9,7,3,12,9,12,9,6,6,2,2,18,15,21,16,43,26,0,0,0,0,0,0,3,3,18,1,0,0,24
+both,16,9,8,2,1,0,0,2,2,0,0,2,1,3,2,3,2,3,2,11,7,7,3,6,3,6,3,5,5,2,2,7,6,9,8,16,9,0,0,0,0,0,0,0,0,15,1,0,0,0

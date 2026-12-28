@@ -1,0 +1,11 @@
+case,title,focus,other,scene,eligible,value
+fk_gain,正解复评增益最大,P0,noFK,matrix_560006_first,223,5247
+fk_loss,正解复评损失最大,P0,noFK,duct_570063_limit,133,-3704
+noise,扰动挽救零增益,P0,noNoise,matrix_560003_middle,113,4780
+noise_lost,无扰动反而更好,noNoise,P0,matrix_560032_entry,117,3097
+blocked,严格逆解被排除,P0,A,duct_570010_limit,44,2481
+occluded,已到达却未看到目标区,P0,H0,matrix_560022_entry,24,4996
+collision,隐藏接触与可行替代,P0,H0,duct_570012_entry,45,1491
+angle,近限位的候选损失,P0,ARflex,duct_570024_limit,126,76
+simple,直接朝向目标占优,C,P0,matrix_560044_entry,184,3166
+ik,松弛逆解占优,ARflex,P0,duct_570034_limit,44,2166

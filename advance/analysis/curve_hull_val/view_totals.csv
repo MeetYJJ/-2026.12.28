@@ -1,0 +1,9 @@
+ref,other,contrast,kind,n,views,complete,same_angles,cert,additional,lost,xs,ys,xr,yr,wins,losses,risk_more,risk_less
+Cycle,Even,order,closed,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cycle,Even,order,convex,288,9,0,9,283,2,0,281,285,0,0,0,4,0,0
+Cycle,Even,order,open,48,0,0,0,48,0,0,48,48,0,0,0,0,0,0
+Cycle,Even,order,pin,48,0,0,0,48,0,0,5,5,9,6,0,0,3,0
+Cycle,Hull,order,closed,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cycle,Hull,order,convex,288,0,0,0,283,0,30,281,251,0,0,31,1,0,0
+Cycle,Hull,order,open,48,0,0,0,48,0,0,48,48,0,0,0,0,0,0
+Cycle,Hull,order,pin,48,0,0,0,48,0,0,5,2,9,9,3,0,2,2

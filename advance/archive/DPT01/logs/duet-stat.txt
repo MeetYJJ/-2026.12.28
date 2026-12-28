@@ -1,0 +1,6 @@
+PASS 2026-12-27T20:27:38Z curve_corridor_val directional inference checks
+PASS 2026-12-27T20:27:42Z curve_direct_val directional inference checks
+PASS 2026-12-27T20:27:47Z DPT01 existing validation 20 proof consistency checks
+PASS 2026-12-27T20:29:21Z curve_corridor_val directional inference checks
+PASS 2026-12-27T20:29:26Z curve_direct_val directional inference checks
+PASS 2026-12-27T20:29:32Z DPT01 existing validation 20 proof consistency checks

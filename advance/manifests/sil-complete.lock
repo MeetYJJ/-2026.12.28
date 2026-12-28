@@ -1,0 +1,5 @@
+16e2ae0f5f1e4d3e0931f7c6ac34a3ee69268b65001ac1e20b49b45416e2a5b7  manifests/sil-choice.lock
+35fe1ec55a271d289f825ec9f79f1a126df5e1c2fbe01a10eab91596baefc816  manifests/sil-frames-done.lock
+5d24ca9ffdf2732bd3295681ca31a3b00f1ac71a57f4fbd4034de23a0a5c210b  manifests/sil-held.lock
+d816661c96e6f9fbf2820008c934c67e2d881cd5af8d5da7556962ba6921bc09  manifests/sil-test-done.lock
+5e2092105d574cbac8120ff0f450558fbed3fb9addf69e7f7894b8325b7b71d1  manifests/sil-usual-done.lock

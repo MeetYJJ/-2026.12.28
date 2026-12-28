@@ -1,0 +1,7 @@
+family,group,n,improved,kept_valid,raw_valid,added,recovered,later,never,masked,all,filtered,unknown,coverage,max_depth_error
+all,all,16,0,15,15,0,0,8,7,0,491520,246749,0,1,1.1652900866465643e-12
+all,depth_limit,15,0,15,15,0,0,8,7,0,470016,237306,0,0,1.1652900866465643e-12
+all,stopped,1,0,0,0,0,0,0,0,0,21504,9443,0,1,2.2737367544323206e-13
+port,all,16,0,15,15,0,0,8,7,0,491520,246749,0,1,1.1652900866465643e-12
+port,depth_limit,15,0,15,15,0,0,8,7,0,470016,237306,0,0,1.1652900866465643e-12
+port,stopped,1,0,0,0,0,0,0,0,0,21504,9443,0,1,2.2737367544323206e-13

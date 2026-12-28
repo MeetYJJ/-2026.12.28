@@ -1,0 +1,14 @@
+ref,other,stage,reason,cases,later,never,recovered,added,straight,curved,queries
+Line,Arc,arc,depth_limit,1616,531,1085,0,324,107093,50190,242931
+Line,Arc,arc,stopped,418,0,0,0,0,23038,29375,74567
+Ray,Arc,arc,depth_limit,1006,409,597,0,219,70225,33071,156614
+Ray,Arc,arc,stopped,301,0,0,0,0,18216,22683,56852
+Ray,Arc,line,depth_limit,414,111,303,4,66,19588,0,41530
+Ray,Arc,line,free_line,467,127,340,3,51,12222,0,36973
+Ray,Arc,line,node_limit,8,1,7,0,0,2040,0,2464
+Ray,Dense,dense,sample_clear,441,369,72,3,2,0,0,38848
+Ray,Dense,dense,stopped,1755,0,0,0,0,0,0,542295
+Ray,Line,line,depth_limit,414,349,65,4,5,19588,0,41530
+Ray,Line,line,free_line,467,370,97,3,7,12222,0,36973
+Ray,Line,line,node_limit,8,8,0,0,0,2040,0,2464
+Ray,Line,line,stopped,1307,0,0,0,0,88441,0,157712

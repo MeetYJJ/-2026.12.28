@@ -1,0 +1,11 @@
+key	indexed_links	query
+ia	18	"follow-the-leader" motion piecewise constant curvature smoothing follow-the-leader tendon driven continuum manipulator oscillations
+ib	18	"follow-the-leader" "piecewise constant curvature" fitting shape path planning tendon-driven continuum robot backbone least squares
+ic	19	"follow-the-leader" "continuum robots" shape control local directions trajectory fit approximation tip path least squares history depth camera inspection tendon
+id	0	"follow-the-leader" "continuum" motion algorithm extension path shape fitting newton PCC approximation kinematics tendon driven robots variable length snake like manipulator projection
+ie	17	"follow-the-leader" tendon-driven robot with fixed base insertion stage error trajectory tip leader follower sectional kinematics original -overview
+if	19	"follow-the-leader" "tendon-driven continuum" trajectory optimization error motion telescoping robot path shape fitted robot 6DOF obstacle clearance
+ig	17	"follow-the-leader" "continuum robot" "rigid" shape fitting planning FTL algorithms insertion minimally invasive tendon driven failure -overview
+ih	13	"follow-the-leader" "tendon-driven" "small" "base" local trajectory inverse problem navigate projection continuum robots follow leader motion planning Zhong Mahoney 2024
+ii	13	"autonomous navigation" "FTL" continuum robot depth contour lumen navigation robot optical flow FTL papers on robot endoscopy Gao Qian Wu source code
+

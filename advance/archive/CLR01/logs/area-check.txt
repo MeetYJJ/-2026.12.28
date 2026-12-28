@@ -1,0 +1,19 @@
+2026-12-27T13:56:56Z port 0 decisions 97 43
+2026-12-27T13:57:16Z port 1 decisions 247 55
+2026-12-27T13:57:35Z port 2 decisions 343 55
+2026-12-27T13:58:06Z port 3 decisions 441 129
+2026-12-27T13:58:26Z port 4 decisions 537 137
+2026-12-27T13:58:45Z port 5 decisions 633 137
+2026-12-27T14:00:14Z port 0 decisions 97 43
+2026-12-27T14:00:34Z port 1 decisions 247 55
+2026-12-27T14:00:54Z port 2 decisions 343 55
+2026-12-27T14:01:31Z port 3 decisions 441 129
+2026-12-27T14:01:52Z port 4 decisions 537 137
+2026-12-27T14:02:09Z port 5 decisions 633 137
+2026-12-27T14:02:32Z coil 0 decisions 729 147
+2026-12-27T14:02:51Z coil 1 decisions 825 147
+2026-12-27T14:03:08Z coil 2 decisions 921 147
+2026-12-27T14:03:32Z coil 3 decisions 1018 215
+2026-12-27T14:03:52Z coil 4 decisions 1114 215
+2026-12-27T14:04:11Z coil 5 decisions 1210 215
+PASS 2026-12-27T14:04:14Z 60 controls 201 zero-weight 72 pairs 1210 decisions 149259 deferred 215 positive charges 11 hidden 0.0 max cost error

@@ -1,0 +1,14 @@
+2026-12-27T20:33:46Z frozen DPT_debug 33bcca3a02e772ed04d4fbf9fec270067fc26bb5c820a22bb4a641ab3428585a 9
+SCENES 2026-12-27T20:33:46Z curve_duet_debug 3 48 aef331da016b6de6e3d66ba28044ad77e0cec8df9b6a0744318b8c93761d9fa4
+RUN 2026-12-27T20:33:46Z curve_duet_debug workers 2 committed 0 / 336 lock cf3f242b1624d32ccd0cd68d048d4c1ab5dd4c0b40c3d79d18fa9f50c705db7a
+AT 2026-12-27T20:33:57Z 16 / 336 elapsed 10.8 s
+AT 2026-12-27T20:34:42Z 144 / 336 elapsed 56.2 s
+AT 2026-12-27T20:35:36Z 304 / 336 elapsed 109.8 s
+DONE 2026-12-27T20:35:45Z curve_duet_debug 336 elapsed 118.91 s
+PASS curve_duet_debug complete 7 methods × 48 = 336
+PASS 2026-12-27T20:35:50Z curve_duet_debug 288 aligned prefix trajectories
+PASS 2026-12-27T20:35:53Z curve_duet_debug certificates ordered over 48 paired conditions
+PASS 2026-12-27T20:35:58Z curve_duet_debug 48 7 methods 0 predeclared comparisons
+PASS 2026-12-27T20:36:10Z curve_duet_debug 29 disk proofs 4 two-return cells 4 joint essential 3.197442310920451e-14 mm max discrepancy
+PASS 2026-12-27T20:36:16Z curve_duet_debug 336 traces 4238 edges 0 unresolved 1.705672600018858e-13 max tip error
+PASS 2026-12-27T20:36:17Z review/duet/67c1f0b7d48ada three old worlds, seven controls and every prefix

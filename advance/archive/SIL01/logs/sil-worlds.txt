@@ -1,0 +1,2 @@
+PASS 2026-12-27T21:52:19Z curve_sil_original 36 unique geometries, dual witness checks, max attempts 4 minimum margin 0.20007006550634637
+PASS 2026-12-27T21:52:29Z curve_sil_debug 108 unique geometries, dual witness checks, max attempts 29 minimum margin 0.20001274369696964

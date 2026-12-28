@@ -1,0 +1,13 @@
+2026-12-27T14:08:55Z curve_junction_sample 1820000 1 attempts 8 blocks
+2026-12-27T14:08:55Z curve_junction_sample 1820001 1 attempts 8 blocks
+2026-12-27T14:08:56Z curve_junction_sample 1820002 1 attempts 8 blocks
+2026-12-27T14:08:56Z curve_junction_sample 1820003 1 attempts 8 blocks
+2026-12-27T14:08:57Z curve_junction_sample 1820004 1 attempts 8 blocks
+2026-12-27T14:08:57Z curve_junction_sample 1820005 1 attempts 8 blocks
+2026-12-27T14:08:58Z curve_junction_sample 1820006 1 attempts 8 blocks
+2026-12-27T14:08:58Z curve_junction_sample 1820007 1 attempts 8 blocks
+2026-12-27T14:08:59Z curve_junction_sample 1820008 1 attempts 8 blocks
+2026-12-27T14:08:59Z curve_junction_sample 1820009 1 attempts 8 blocks
+2026-12-27T14:08:59Z curve_junction_sample 1820010 1 attempts 8 blocks
+2026-12-27T14:09:00Z curve_junction_sample 1820011 1 attempts 8 blocks
+PASS 2026-12-27T14:09:00Z curve_junction_sample 144 worlds 132 witnesses 0.20040017611971167 4.4853626435187596e-05 1 max attempts

@@ -1,0 +1,1 @@
+PASS 65536 positions 0.99989 largest ratio, 115 accepted 285 rejected 0 at cap 1007136 disk probes 0.0913829 smallest spare mm, bridge rejected

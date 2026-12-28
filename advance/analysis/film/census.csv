@@ -1,0 +1,94 @@
+run,first,second,kind,n,width,total,gained,lost,first_win,first_loss
+workarc_test,Active,P0,coil,2,82.0,200,200,0,coil_947000[0] success / contact,
+workarc_test,Active,P0,coil,2,92.0,200,200,0,coil_947000[1] success / contact,
+workarc_test,Active,P0,coil,2,110.0,200,200,0,coil_947000[2] success / contact,
+workarc_test,Active,P0,coil,8,82.0,200,198,0,coil_947000[3] success / contact,
+workarc_test,Active,P0,coil,8,92.0,200,200,0,coil_947000[4] success / contact,
+workarc_test,Active,P0,coil,8,110.0,200,200,0,coil_947000[5] success / contact,
+workarc_test,Active,P0,port,2,68.0,200,98,0,port_937000[0] success / contact,
+workarc_test,Active,P0,port,2,76.0,200,153,1,port_937000[1] success / contact,port_937107[1] no_endpoint / success
+workarc_test,Active,P0,port,2,94.0,200,179,0,port_937000[2] success / contact,
+workarc_test,Active,P0,port,5,68.0,200,196,0,port_937000[3] success / contact,
+workarc_test,Active,P0,port,5,76.0,200,200,0,port_937000[4] success / contact,
+workarc_test,Active,P0,port,5,94.0,200,200,0,port_937000[5] success / contact,
+workarc_test,Active,VisualWork,coil,2,82.0,200,92,0,coil_947001[0] success / contact,
+workarc_test,Active,VisualWork,coil,2,92.0,200,21,0,coil_947000[1] success / contact,
+workarc_test,Active,VisualWork,coil,2,110.0,200,1,0,coil_947021[2] success / no_endpoint,
+workarc_test,Active,VisualWork,coil,8,82.0,200,106,0,coil_947002[3] success / contact,
+workarc_test,Active,VisualWork,coil,8,92.0,200,32,0,coil_947010[4] success / contact,
+workarc_test,Active,VisualWork,coil,8,110.0,200,1,0,coil_947122[5] success / no_endpoint,
+workarc_test,Active,VisualWork,port,2,68.0,200,60,34,port_937000[0] success / no_endpoint,port_937019[0] budget / success
+workarc_test,Active,VisualWork,port,2,76.0,200,65,14,port_937003[1] success / no_endpoint,port_937009[1] no_endpoint / success
+workarc_test,Active,VisualWork,port,2,94.0,200,55,2,port_937003[2] success / no_endpoint,port_937038[2] no_endpoint / success
+workarc_test,Active,VisualWork,port,5,68.0,200,83,1,port_937001[3] success / no_endpoint,port_937068[3] no_endpoint / success
+workarc_test,Active,VisualWork,port,5,76.0,200,40,0,port_937004[4] success / no_endpoint,
+workarc_test,Active,VisualWork,port,5,94.0,200,7,0,port_937032[5] success / no_endpoint,
+curve_test,R2,TBSc,coil,2,82.0,200,0,0,,
+curve_test,R2,TBSc,coil,2,92.0,200,0,0,,
+curve_test,R2,TBSc,coil,2,110.0,200,0,0,,
+curve_test,R2,TBSc,coil,8,82.0,200,1,0,coil_944026[3] success / no_endpoint,
+curve_test,R2,TBSc,coil,8,92.0,200,0,0,,
+curve_test,R2,TBSc,coil,8,110.0,200,0,0,,
+curve_test,R2,TBSc,port,2,68.0,200,38,17,port_934001[0] success / budget,port_934041[0] budget / success
+curve_test,R2,TBSc,port,2,76.0,200,6,31,port_934023[1] success / no_endpoint,port_934000[1] no_endpoint / success
+curve_test,R2,TBSc,port,2,94.0,200,3,7,port_934013[2] success / budget,port_934005[2] no_endpoint / success
+curve_test,R2,TBSc,port,5,68.0,200,88,2,port_934001[3] success / no_endpoint,port_934076[3] no_endpoint / success
+curve_test,R2,TBSc,port,5,76.0,200,0,0,,
+curve_test,R2,TBSc,port,5,94.0,200,0,0,,
+curve_test,R2,Dual,coil,2,82.0,200,0,0,,
+curve_test,R2,Dual,coil,2,92.0,200,0,0,,
+curve_test,R2,Dual,coil,2,110.0,200,0,0,,
+curve_test,R2,Dual,coil,8,82.0,200,2,1,coil_944119[3] success / no_endpoint,coil_944078[3] no_endpoint / success
+curve_test,R2,Dual,coil,8,92.0,200,0,0,,
+curve_test,R2,Dual,coil,8,110.0,200,0,0,,
+curve_test,R2,Dual,port,2,68.0,200,8,51,port_934011[0] success / path_budget,port_934002[0] budget / success
+curve_test,R2,Dual,port,2,76.0,200,1,36,port_934177[1] success / no_endpoint,port_934000[1] no_endpoint / success
+curve_test,R2,Dual,port,2,94.0,200,0,9,,port_934005[2] no_endpoint / success
+curve_test,R2,Dual,port,5,68.0,200,25,5,port_934023[3] success / no_endpoint,port_934021[3] no_endpoint / success
+curve_test,R2,Dual,port,5,76.0,200,0,0,,
+curve_test,R2,Dual,port,5,94.0,200,0,0,,
+workarc_test,Active,Ray,coil,2,82.0,200,0,0,,
+workarc_test,Active,Ray,coil,2,92.0,200,0,0,,
+workarc_test,Active,Ray,coil,2,110.0,200,0,0,,
+workarc_test,Active,Ray,coil,8,82.0,200,2,0,coil_947058[3] success / stuck,
+workarc_test,Active,Ray,coil,8,92.0,200,0,0,,
+workarc_test,Active,Ray,coil,8,110.0,200,0,0,,
+workarc_test,Active,Ray,port,2,68.0,200,32,0,port_937000[0] success / stuck,
+workarc_test,Active,Ray,port,2,76.0,200,0,0,,
+workarc_test,Active,Ray,port,2,94.0,200,0,0,,
+workarc_test,Active,Ray,port,5,68.0,200,97,0,port_937001[3] success / stuck,
+workarc_test,Active,Ray,port,5,76.0,200,0,0,,
+workarc_test,Active,Ray,port,5,94.0,200,0,0,,
+workarc_plain,Active,Ray,plain,1,88.0,320,0,0,,
+workarc_plain,Active,Ray,plain,1,104.0,320,0,0,,
+workarc_plain,Active,Ray,plain,1,128.0,320,0,0,,
+workarc_plain,Active,Ray,plain,1,154.0,320,0,0,,
+workarc_plain,Active,Ray,plain,3,88.0,320,0,0,,
+workarc_plain,Active,Ray,plain,3,104.0,320,1,0,plain_968100[5] success / stuck,
+workarc_plain,Active,Ray,plain,3,128.0,320,0,0,,
+workarc_plain,Active,Ray,plain,3,154.0,320,0,0,,
+workarc_plain,Active,Ray,plain,6,88.0,320,0,0,,
+workarc_plain,Active,Ray,plain,6,104.0,320,1,0,plain_968143[9] success / stuck,
+workarc_plain,Active,Ray,plain,6,128.0,320,0,0,,
+workarc_plain,Active,Ray,plain,6,154.0,320,0,0,,
+workarc_plain,Active,Ray,plain,9,88.0,320,0,0,,
+workarc_plain,Active,Ray,plain,9,104.0,320,1,0,plain_968297[13] success / stuck,
+workarc_plain,Active,Ray,plain,9,128.0,320,0,0,,
+workarc_plain,Active,Ray,plain,9,154.0,320,0,0,,
+curve_transit_val,D1,U5,elbow,0,0.0,144,24,0,elbow_1902000[8] success / stuck,
+curve_transit_val,D1,U5,elbow,1,72.0,96,61,0,elbow_1902001[0] success / budget,
+curve_transit_val,D1,U5,elbow,1,86.0,96,45,0,elbow_1902000[1] success / stuck,
+curve_transit_val,D1,U5,elbow,4,72.0,144,24,14,elbow_1902000[2] success / stuck,elbow_1902002[9] budget / success
+curve_transit_val,D1,U5,elbow,4,86.0,96,24,0,elbow_1902000[3] success / stuck,
+curve_area,Area,R2,coil,2,82.0,200,0,0,,
+curve_area,Area,R2,coil,2,92.0,200,0,0,,
+curve_area,Area,R2,coil,2,110.0,200,0,0,,
+curve_area,Area,R2,coil,8,82.0,200,1,0,coil_1690168[3] success / path_budget,
+curve_area,Area,R2,coil,8,92.0,200,0,0,,
+curve_area,Area,R2,coil,8,110.0,200,0,0,,
+curve_area,Area,R2,port,2,68.0,200,11,1,port_1680011[0] success / budget,port_1680136[0] no_endpoint / success
+curve_area,Area,R2,port,2,76.0,200,0,0,,
+curve_area,Area,R2,port,2,94.0,200,0,0,,
+curve_area,Area,R2,port,5,68.0,200,3,3,port_1680028[3] success / contact,port_1680001[3] no_endpoint / success
+curve_area,Area,R2,port,5,76.0,200,0,0,,
+curve_area,Area,R2,port,5,94.0,200,0,0,,

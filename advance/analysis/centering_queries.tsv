@@ -1,0 +1,19 @@
+key	indexed_links	query
+ka	2	"robotic endoscope" "navigation" depth "distance transform" center lumen "follow-the-leader" endoscopic control steering camera
+kb	8	"follow-the-leader" autonomous navigation robot continuum point of interest depth contour steering guidance narrow "navigation point" Gao Qian
+kc	7	"continuum manipulator" "viewpoint" "exploration" RL unknown confined end-effector "depth" robot inverse kinematics Jacobian active navigation research
+kd	15	"continuum robot" camera "deepest" center of mass "navigation" autonomous steering image visual target steerable bronchoscope center segmentation depth direction
+ke	9	"snake arm" "autonomous navigation" sensor planning "unknown" visual-guided snake robot narrow environment tip camera point cloud steering video manipulation unknown
+kf	12	"continuum robots" robot monocular camera control "path" lumen robot steering real depth autonomous navigation narrow cavity spiral depth algorithm github
+kg	13	"tendon-driven continuum robot" "navigation" visual guidance lumen tracking center image endoscopy autonomous open-source depth steering
+kh	5	"continuum robot" "active vision" autonomous exploration "next viewpoint" inspection confined arm endoscopic obstacle mapping viewpoint planning real-time
+ki	15	"cable-driven" "autonomous" hyper-redundant manipulators depth data unknown obstacle planning confined environments point cloud guidance steering direction 
+kj	14	"autonomous advancement" "depth maps" bronchoscopic snake Hata Banach bronchoscopy CT phantoms robot algorithm autonomous advancement centroid paper
+kk	10	"autonomous advancement" "robotic bronchoscope" lumen peak detection Hata technical study advancement lung phantoms
+kl	13	snake Hata autonomous robotic bronchoscope "deepest point" joystick depth map autonomous navigation bronchoscopic robot image-based servo control
+km	14	"bronchoscopy" Hata autonomous "lumen" deep learning centering steering image segmentation autonomous robot bronchoscopic navigation site:pmc.ncbi.nlm.nih.gov
+kn	15	robotic autonomous advancement bronchoscopic colon phantom "Hata" steering automated depth planning navigation -patent -patents
+ko	10	automatic orientation and insertion bronchoscopy image guidance lumen center Zou Guan code pdf robotic auto insertion PRM depth
+kp	11	robotic bronchoscopic autonomous advancement depth Hata robot navigation depth map semi-automation paper site:pubmed.ncbi.nlm.nih.gov
+kq	13	"Conditional Autonomy in Robot-Assisted Transbronchial Interventions" pdf segmentation autonomous depth map bronchoscope peak Hata -youtube
+kr	7	"A Real-Time, Semi-Autonomous Navigation Platform" center deep lumen steering pdf controller center approach depth robot

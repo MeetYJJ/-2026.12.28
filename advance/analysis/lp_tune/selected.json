@@ -1,0 +1,1 @@
+{"LPax":{"a":22,"b":0.03,"constrain":true,"method":"LP","ratio":8000,"rho":67,"union":false,"visual":false},"LPmix":{"a":24,"b":0.045,"constrain":true,"method":"LP","ratio":4000,"rho":67,"union":true,"visual":true},"LPvis":{"a":24,"b":0.045,"constrain":true,"method":"LP","ratio":4000,"rho":67,"union":false,"visual":true}}

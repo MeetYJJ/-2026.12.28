@@ -1,0 +1,1 @@
+{"desc":"三腔圆孔的板后观测与末端纵深","inputs":{"analysis/chamber/nominal.csv":"e37a7cb5fc27ac827db9682b12b0e489cae3d2997c5763c5b5fdcda3eada7589"},"name":"circular","outputs":{"figures/circular.png":"0decc81b280c82f0bbb910bffc480d65a0ff318e99fb2f7a880a07e7e1c569d3","figures/circular.svg":"4b8ba7fe259e40be59afc7f24394de0b6a0a0a0a17663ff0dda5f5038c95f320"},"script":"rigfig.chamber"}

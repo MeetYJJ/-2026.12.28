@@ -1,0 +1,13 @@
+key	indexed_links	query
+ja	4	"蛇形机械臂" "主动视觉" 观测位姿 下一最佳视点 未知环境 探索 视觉 避障 机械臂
+jb	8	"蛇形臂" "视点" 探索 自主 末端内窥 导航 管道 探索 超冗余 导向 视觉
+jc	5	site:patents.google.com "蛇形机械臂" "探索" 前端 视点 云 避障 探索方向
+jd	0	site:cnki.com.cn 超冗余 连续体 机械臂 管腔 导航 前进方向 末端 视觉 蛇形 机器人
+je	11	"Tip" "Snake-Arm" "active" point cloud exploration confined environment robotic manipulators multi-segment navigation view planning root tunnel navigation camera inspect
+jf	10	"snake arm" visual feedback point cloud "tip-following" camera navigation automatic direction obstacle unknown narrow spaces autonomous borescope snake arm sensing
+jg	5	"continuum" "follow-the-leader" next view endoscopic "visual navigation" free-space center lumen autonomous sight trajectory steering depth centroid 
+jh	18	"active vision" continuum endoscope robot autonomous "view planning" flexible robot viewpoint planning active exploration unknown medical volume next best view robotic endoscopy active occlusions
+ji	8	"planning" "continuum" unknown environments "robotic endoscope" active exploration dense map unobserved robotic endoscopy frontier view selection
+jj	8	"viewpoint planning" "snake" cable driven hyper redundant "inspection" confined space robots coverage inaccessible workspace viewpoint optimization robotic manipulators
+jk	18	"NBV" depth sampling jacobian "next-best-view" candidate endoscope continuum robot active sensing redundancy arm inverse Jacobian frontier configuration
+jl	13	"active" "snake robot" next-best-view 3D scene search guidance end effector novelty vision active exploration UAV crawler aerial snake-like manipulator articulated long arm tip end sensor

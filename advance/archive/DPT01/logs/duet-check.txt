@@ -1,0 +1,13 @@
+PASS 2026-12-27T20:35:49Z 268 same and 534 different-depth mixtures, 19248 sample paths
+2026-12-27T20:35:49Z {'example': 'misaligned', 'line': 'open', 'joint': 'open', 'solo': 'open', 'arc': 'open'}
+2026-12-27T20:35:49Z {'example': 'bend', 'line': 'line', 'joint': 'open', 'solo': 'open', 'arc': 'open'}
+2026-12-27T20:35:49Z {'example': 'tangent', 'line': 'open', 'joint': 'open', 'solo': 'open', 'arc': 'open'}
+2026-12-27T20:35:49Z {'example': 'wall', 'line': 'line', 'joint': 'arc', 'solo': 'arc', 'arc': 'arc'}
+2026-12-27T20:35:49Z {'example': 'empty', 'line': 'open', 'joint': 'open', 'solo': 'open', 'arc': 'open'}
+2026-12-27T20:35:49Z {'example': 'ring19', 'line': 'line', 'joint': 'joint', 'solo': 'open', 'arc': 'open'}
+2026-12-27T20:35:49Z {'example': 'ring22', 'line': 'line', 'joint': 'joint', 'solo': 'open', 'arc': 'open'}
+2026-12-27T20:35:49Z {'example': 'ring24', 'line': 'line', 'joint': 'joint', 'solo': 'open', 'arc': 'open'}
+2026-12-27T20:35:49Z {'example': 'ring26', 'line': 'line', 'joint': 'open', 'solo': 'open', 'arc': 'open'}
+2026-12-27T20:35:49Z {'example': 'ring27', 'line': 'line', 'joint': 'open', 'solo': 'open', 'arc': 'open'}
+PASS 2026-12-27T20:35:49Z positive proofs 0 single and 20 dual leaves
+PASS 2026-12-27T20:38:08Z 140 runs 100 archive matches 120 prefixes 18 proofs 7 hidden swaps

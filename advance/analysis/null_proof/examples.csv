@@ -1,0 +1,16 @@
+case,title,focus,other,scene,eligible,value,field,rule,target
+arc_fk,连续弧 · 正解复评增加,P0,noFK,coil_1660049_limit,241,510.0,gain,median,510.0
+arc_no_fk,连续弧 · 参考代评分反而更好,noFK,P0,coil_1660017_entry,252,324.0,gain,median,326.0
+arc_rescue,连续弧 · 扰动挽回无效候选库,P0,noNoise,coil_1660052_first,125,50.0,gain,median,50.0
+arc_cost,连续弧 · 扰动多动且无新增优势,P0,noNoise,port_1650068_middle,113,0.030316966546890284,q_norm,median,0.030316966546890284
+arc_view,连续弧 · 行空间多得,RowEq,NullEq,port_1650049_middle,335,262.0,gain,median,262.0
+arc_shape,连续弧 · 零空间多得,NullEq,RowEq,coil_1660076_limit,186,277.0,gain,median,266.5
+arc_lim,连续弧 · 临界角处去引导占优,noGuide,P0,port_1650085_limit,120,367.0,gain,median,378.0
+arc_inv,连续弧 · 松弛逆解占优,ARflex,P0,coil_1660033_limit,99,423.0,gain,median,423.0
+arc_roll,连续弧 · 自由滚转占优,ARaxis,AR,coil_1660016_entry,115,49.0,gain,median,49.0
+arc_empty,连续弧 · 没有前沿参考,R2,P0,coil_1660023_middle,30,13.0,gain,median,13.0
+arc_bump,连续弧 · 原方法接触、方向法有新格,R2,P0,coil_1660082_limit,18,435.0,gain,median,435.0
+arc_aim,连续弧 · 仅改终评分多得,EndF,P0,port_1650045_entry,267,534.0,gain,median,534.0
+arc_ablate,连续弧 · 仅改终评分少得,P0,EndF,coil_1660017_limit,144,298.0,gain,median,298.0
+arc_far,连续弧 · 偏离参考仍有新增,P0,ARflex,coil_1660039_limit,230,187.0,gain,median,186.0
+arc_blind,连续弧 · 已到达却看不到目标,H0,P0,port_1650059_entry,88,579.0,gain,median,575.0

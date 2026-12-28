@@ -1,0 +1,3 @@
+id,idx,anchor,sign,step,change,risk,slot,expected,same,path_rank,paths,failed,reject,r2_end,area_end
+port_1680049,3,0,1,5,0,0,16,15,0,1,2,1,1,success,success
+port_1680100,3,0,1,14,0,0,0,6,0,1,2,1,1,success,success

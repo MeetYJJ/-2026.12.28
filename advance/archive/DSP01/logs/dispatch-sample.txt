@@ -1,0 +1,9 @@
+2026-12-27T15:47:16Z curve_dispatch_sample 2000000 1 attempts 8 blocks
+2026-12-27T15:47:17Z curve_dispatch_sample 2000001 1 attempts 8 blocks
+2026-12-27T15:47:17Z curve_dispatch_sample 2000002 1 attempts 8 blocks
+2026-12-27T15:47:18Z curve_dispatch_sample 2000003 1 attempts 8 blocks
+2026-12-27T15:47:18Z curve_dispatch_sample 2000004 1 attempts 8 blocks
+2026-12-27T15:47:19Z curve_dispatch_sample 2000005 1 attempts 8 blocks
+2026-12-27T15:47:19Z curve_dispatch_sample 2000006 1 attempts 8 blocks
+2026-12-27T15:47:20Z curve_dispatch_sample 2000007 1 attempts 8 blocks
+PASS 2026-12-27T15:47:20Z curve_dispatch_sample 96 worlds 88 witnesses 0.20069786402768935 0.0009022224328427089 1 max attempts

@@ -1,0 +1,13 @@
+2026-12-27T17:10:48Z 0 8 8 point clouds
+2026-12-27T17:11:04Z 1 16 8 point clouds
+2026-12-27T17:11:17Z 2 24 8 point clouds
+2026-12-27T17:12:40Z 3 32 16 point clouds
+2026-12-27T17:13:00Z 4 40 16 point clouds
+2026-12-27T17:13:20Z 5 48 16 point clouds
+2026-12-27T17:14:56Z 6 56 24 point clouds
+2026-12-27T17:15:09Z 7 64 24 point clouds
+2026-12-27T17:15:29Z 8 72 24 point clouds
+2026-12-27T17:15:48Z 9 80 24 point clouds
+2026-12-27T17:18:08Z 10 88 32 point clouds
+2026-12-27T17:18:09Z 11 96 32 point clouds
+PASS 2026-12-27T17:18:09Z 96 closed loops 24 originals 8 blind pairs 32 exhaustive matches 32 clouds 2.8421709430404007e-13 max error

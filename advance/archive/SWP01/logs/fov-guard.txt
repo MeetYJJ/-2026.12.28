@@ -1,0 +1,41 @@
+2026-12-27T21:34:20Z curve_fov port_2100003 984 984 new 66.11 s
+2026-12-27T21:35:21Z curve_fov port_2100007 1968 1968 new 127.12 s
+2026-12-27T21:36:22Z curve_fov port_2100011 2952 2952 new 188.35 s
+2026-12-27T21:37:22Z curve_fov port_2100015 3936 3936 new 248.89 s
+2026-12-27T21:38:30Z curve_fov port_2100019 4920 4920 new 316.47 s
+2026-12-27T21:39:36Z curve_fov port_2100023 5904 5904 new 382.35 s
+2026-12-27T21:40:39Z curve_fov port_2100028 7134 7134 new 445.65 s
+2026-12-27T21:41:44Z curve_fov port_2100033 8364 8364 new 510.13 s
+2026-12-27T21:42:55Z curve_fov port_2100038 9594 9594 new 581.34 s
+2026-12-27T21:44:04Z curve_fov port_2100043 10824 10824 new 650.56 s
+2026-12-27T21:45:16Z curve_fov port_2100048 12054 12054 new 722.34 s
+2026-12-27T21:46:30Z curve_fov port_2100053 13284 13284 new 796.49 s
+2026-12-27T21:47:34Z curve_fov port_2100057 14268 14268 new 860.33 s
+2026-12-27T21:48:39Z curve_fov port_2100061 15252 15252 new 924.99 s
+2026-12-27T21:49:41Z curve_fov port_2100065 16236 16236 new 987.02 s
+2026-12-27T21:50:44Z curve_fov port_2100069 17220 17220 new 1050.56 s
+2026-12-27T21:51:47Z curve_fov port_2100073 18204 18204 new 1113.36 s
+2026-12-27T21:52:47Z curve_fov port_2100077 19188 19188 new 1173.4 s
+2026-12-27T21:53:53Z curve_fov port_2100081 20172 20172 new 1239.14 s
+2026-12-27T21:55:04Z curve_fov port_2100086 21402 21402 new 1310.83 s
+2026-12-27T21:56:07Z curve_fov port_2100091 22632 22632 new 1373.7 s
+2026-12-27T21:57:13Z curve_fov port_2100096 23862 23862 new 1439.6 s
+2026-12-27T21:58:20Z curve_fov port_2100100 24846 24846 new 1506.41 s
+2026-12-27T21:59:20Z curve_fov port_2100104 25830 25830 new 1566.86 s
+2026-12-27T22:00:24Z curve_fov port_2100109 27060 27060 new 1630.69 s
+2026-12-27T22:01:34Z curve_fov port_2100114 28290 28290 new 1700.38 s
+2026-12-27T22:02:47Z curve_fov port_2100119 29520 29520 new 1773.75 s
+2026-12-27T22:03:53Z curve_fov port_2100124 30750 30750 new 1839.54 s
+2026-12-27T22:05:04Z curve_fov port_2100129 31980 31980 new 1910.8 s
+2026-12-27T22:06:18Z curve_fov port_2100134 33210 33210 new 1984.5 s
+2026-12-27T22:07:31Z curve_fov port_2100139 34440 34440 new 2057.2 s
+reported contact has no witness
+AUDIT ERROR curve_fov curve_fov port_2100142 3
+Traceback (most recent call last):
+  File "audit/prove_arcs.py", line 96, in <module>
+    else:verify_arcs(name)
+  File "audit/prove_arcs.py", line 61, in verify_arcs
+    obs=guard(dict(geom=w['geom'],items=entries))
+  File "/home/nvidia/NBV/NBV_Ubuntu2004/advance/scripts/common.py", line 36, in __call__
+    if not line:raise RuntimeError('%s closed with %s'%(self.exe,self.proc.wait()))
+RuntimeError: audit/arc_guard closed with 2

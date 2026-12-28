@@ -1,0 +1,7 @@
+family,population,all,different,episodes,size,active_hit,active_free,active_actual,active_predicted,active_both,active_arrived,active_success,active_risk,zero_hit,zero_free,zero_actual,zero_predicted,zero_both,zero_arrived,zero_success,zero_risk,more_actual,less_actual,more_predicted,less_predicted,more_hit,less_hit,more_free,less_free,more_success,less_success,more_risk,less_risk
+all,changed,2400,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,reached,2400,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+coil,changed,1200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+coil,reached,1200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+port,changed,1200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+port,reached,1200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

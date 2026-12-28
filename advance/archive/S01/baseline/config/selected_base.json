@@ -1,0 +1,1 @@
+{"A":{"compare":{"ik_start":0.065}},"AR":{"compare":{"ik_start":0.065}},"AReach":{"compare":{"ik_start":0.065}},"ARwide":{"compare":{"ik_start":0.115,"relax_deg":25,"relax_mm":40}},"B":{},"C":{},"Cwide":{"override":{"policy":{"perturb":0.06}}}}

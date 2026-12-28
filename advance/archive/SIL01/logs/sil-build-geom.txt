@@ -1,0 +1,43 @@
+make: 进入目录“/home/nvidia/NBV/NBV_Ubuntu2004/advance/sil”
+g++ -std=c++17 -O3 -ffp-contract=off -Wall -Wextra -Wpedantic -Wno-class-memaccess -I../archive/CUR03/look -I../archive/CUR02/sight -I../archive/STOP01/stop -I../archive/CUR01/curve/overlay -I../archive/F01/baseline -I/usr/include/eigen3 -I/usr/include/jsoncpp -DEIGEN_DONT_PARALLELIZE generator.cpp -o generator -ljsoncpp
+generator.cpp: In lambda function:
+generator.cpp:63:30: error: parse error in template argument list
+   63 |         if(k=="frame")return family<Twist<false>>(m,r);
+      |                              ^~~~~~~~~~~~~~~~~~~~
+generator.cpp:63:54: error: no matching function for call to ‘family<<expression error> >(snake::Model&, const JsonV&)’
+   63 |         if(k=="frame")return family<Twist<false>>(m,r);
+      |                                                      ^
+In file included from generator.cpp:3:
+../archive/CUR01/curve/generator.cpp:176:7: note: candidate: ‘template<class Geometry> nbv::JsonV bench::family(const snake::Model&, const JsonV&)’
+  176 | JsonV family(const Model&m,const JsonV&job){
+      |       ^~~~~~
+../archive/CUR01/curve/generator.cpp:176:7: note:   template argument deduction/substitution failed:
+generator.cpp:63:54: error: template argument 1 is invalid
+   63 |         if(k=="frame")return family<Twist<false>>(m,r);
+      |                                                      ^
+generator.cpp:64:31: error: parse error in template argument list
+   64 |         if(k=="barred")return family<Twist<true>>(m,r);
+      |                               ^~~~~~~~~~~~~~~~~~~
+generator.cpp:64:54: error: no matching function for call to ‘family<<expression error> >(snake::Model&, const JsonV&)’
+   64 |         if(k=="barred")return family<Twist<true>>(m,r);
+      |                                                      ^
+In file included from generator.cpp:3:
+../archive/CUR01/curve/generator.cpp:176:7: note: candidate: ‘template<class Geometry> nbv::JsonV bench::family(const snake::Model&, const JsonV&)’
+  176 | JsonV family(const Model&m,const JsonV&job){
+      |       ^~~~~~
+../archive/CUR01/curve/generator.cpp:176:7: note:   template argument deduction/substitution failed:
+generator.cpp:64:54: error: template argument 1 is invalid
+   64 |         if(k=="barred")return family<Twist<true>>(m,r);
+      |                                                      ^
+In file included from ../archive/CUR01/curve/generator.cpp:3,
+                 from generator.cpp:3:
+../archive/CUR01/curve/overlay/io.hpp: In instantiation of ‘int streamio::run(F) [with F = main()::<lambda(const JsonV&)>]’:
+generator.cpp:66:6:   required from here
+../archive/CUR01/curve/overlay/io.hpp:15:18: error: ‘void v’ has incomplete type
+   15 |             auto v=f(parse(line));
+      |                  ^
+make: 进入目录“/home/nvidia/NBV/NBV_Ubuntu2004/advance/sil”
+g++ -std=c++17 -O3 -ffp-contract=off -Wall -Wextra -Wpedantic -Wno-class-memaccess -I../archive/CUR03/look -I../archive/CUR02/sight -I../archive/STOP01/stop -I../archive/CUR01/curve/overlay -I../archive/F01/baseline -I/usr/include/eigen3 -I/usr/include/jsoncpp -DEIGEN_DONT_PARALLELIZE generator.cpp -o generator -ljsoncpp
+make: *** [Makefile:6：generator] 错误 1
+make: 离开目录“/home/nvidia/NBV/NBV_Ubuntu2004/advance/sil”
+make: 离开目录“/home/nvidia/NBV/NBV_Ubuntu2004/advance/sil”

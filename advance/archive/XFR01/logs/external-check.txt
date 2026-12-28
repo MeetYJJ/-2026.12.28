@@ -1,0 +1,1 @@
+PASS 2026-12-27T17:04:47Z pilot strata, entry checks, three branches, exact test 627 rows

@@ -1,0 +1,1 @@
+{"Blob":{"eta":0.35,"method":"Blob","smooth":0.38},"QServo":{"kappa":0.3,"method":"QServo","quantile":0.6,"smooth":0.38},"Servo":{"eta":0.35,"kappa":0.3,"method":"Servo"},"Switch":{"eta":0.35,"method":"Switch","tau":0.22}}

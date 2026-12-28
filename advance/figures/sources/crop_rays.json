@@ -1,0 +1,1 @@
+{"desc":"对准同一前向平面时，中央裁切与同像素缩角的区别","inputs":{"config/curve_fov.json":"8458ec2f8b2cd1cd7df69dfd8620cb76cd01e3f5c0e5ed8598d623ccf4fe3969"},"name":"crop_rays","outputs":{"figures/crop_rays.png":"755fb379be6bb9d062c98d96da4d742d98ebb57b65e1b61d16b2d70beb7e1466","figures/crop_rays.svg":"3c6c5c3dcb3023685934d7c7dd95986390b680d034d8b5dee7947d3fc455775f"},"script":"sensorfig.cropfig"}

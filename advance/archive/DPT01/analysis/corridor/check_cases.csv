@@ -1,0 +1,16 @@
+case,method,ray_stop,finite_best,conditional_stop,tests,margin,leaves,reason
+misaligned,dense,1,23.052503917721648,1,256,,0,dense
+misaligned,line,1,23.052503917721648,0,33,,0,free_line
+misaligned,arc,1,23.052503917721648,0,33,,0,free_line
+bend,dense,1,26.076,1,256,,0,dense
+bend,line,1,26.076,1,45,0.11569179687190001,34,line
+bend,arc,1,26.076,0,67,,0,depth_limit
+tangent,dense,0,28.5,1,256,,0,dense
+tangent,line,0,28.5,0,1,,0,free_line
+tangent,arc,0,28.5,0,1,,0,free_line
+wall,dense,1,1.939975459756768,1,256,,0,dense
+wall,line,1,1.939975459756768,1,5,0.10382181475611318,4,line
+wall,arc,1,1.939975459756768,1,26,1.402289879346835,16,arc
+empty,dense,0,,0,1,,0,sample_clear
+empty,line,0,,0,1,,0,free_line
+empty,arc,0,,0,1,,0,free_line

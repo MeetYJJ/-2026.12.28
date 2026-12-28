@@ -1,0 +1,5 @@
+kind,n,positive,disk,surface,stops,disk_stops,same,success,lost,arrive,risk,avoided,leftover,avoid_disk,lost_disk
+convex,1920,1902,0,0,0,0,1920,1896,0,1896,0,0,0,0,0
+open,320,320,0,0,0,0,320,320,0,320,0,0,0,0,0
+closed,320,0,0,0,0,0,320,0,0,0,0,0,0,0,0
+pin,320,320,286,320,310,276,10,25,25,0,64,64,0,44,11

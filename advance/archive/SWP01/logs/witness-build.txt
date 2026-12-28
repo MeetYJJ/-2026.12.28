@@ -1,0 +1,8 @@
+make: 进入目录“/home/nvidia/NBV/NBV_Ubuntu2004/advance/audit/accurate”
+/usr/bin/python3 assemble.py
+g++ -std=c++17 -O3 -ffp-contract=off -Wpedantic -Wall -Wextra -Wno-class-memaccess -I/usr/include/eigen3 -I/usr/include/jsoncpp -DEIGEN_DONT_PARALLELIZE guard.cpp -ljsoncpp -o guard
+guard.cpp: In function ‘int main()’:
+guard.cpp:329:56: warning: missing initializer for member ‘Audit::refinement’ [-Wmissing-field-initializers]
+  329 |             for(auto &trial:v["items"])r.append(Audit{o}.run(trial));
+      |                                                        ^
+make: 离开目录“/home/nvidia/NBV/NBV_Ubuntu2004/advance/audit/accurate”

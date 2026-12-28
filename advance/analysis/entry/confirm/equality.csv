@@ -1,0 +1,5 @@
+family,factor,n,equal,close,same,same_roi,changes,median
+duct,count,4800,2,2,2,2,0,305.0
+duct,width,4800,0,0,0,0,0,3042.0
+matrix,count,4800,0,0,0,0,0,1846.0
+matrix,width,4800,0,0,0,0,0,682.0

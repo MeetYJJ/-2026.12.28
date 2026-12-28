@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>狭窄空间中的主动选向 · 蛇形臂实验</title>
+<link rel="stylesheet" href="dashboard/style.css">
+</head>
+<body>
+<header><div class="wrap top">
+ <a class="brand" href="./index.html" aria-label="回到实验起点"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" fill="#0b5057" rx="10"/><path d="M9 33 L9 26 Q9 19 16 19 H22 Q28 19 28 12" fill="none" stroke="#bff2dc" stroke-width="5"/><circle cx="9" cy="29" r="3.4" fill="#f0fafa"/><circle cx="18" cy="19" r="3.4" fill="#f0fafa"/><path d="M23 11L26 5H30L33 11Z" fill="#ffc86d"/></svg><span>蛇形臂主动视觉<small>仿真实验记录</small></span></a>
+ <nav><a href="#compare">同场景比较</a><a href="blend.html">工况占比</a><a href="#trials">查回合</a><a href="recovery.html">失败分支</a><a href="viewer/pair.html?scene=constricted&amp;jump=fork">三维回放</a><a href="#read">论文与数据</a></nav>
+</div></header>
+<main class="wrap">
+<section class="lead" aria-label="实验说明">
+ <div class="intro">
+ <div class="kicker"><i></i> 局部运动规划　 /　 末端视觉</div>
+ <h1>狭窄空间中的主动选向</h1>
+ <p>当视野里同时有多个开口，哪一个方向既能获得新观测，也能让后续臂身通过？根据仿真记录，逐一比较选向、跟随与停止规则。</p>
+ <dl class="spec"><div><dt>本体含两端</dt><dd>500 <small>mm</small></dd></div><div><dt>外径</dt><dd>60 <small>mm</small></dd></div><div><dt>每节合偏角</dt><dd>≤ 25°</dd></div><div><dt>含首帧</dt><dd>26 <small>帧</small></dd></div></dl>
+ <div class="links"><a class="btn" href="viewer/index.html?scene=constricted&amp;method=R2&amp;tick=7">查看整臂与相机 ↗</a><a class="btn light" href="viewer/choices.html?case=arc_fk&amp;optics=1">单步候选与视线 ↗</a></div>
+ </div>
+ <div class="demo">
+ <div class="topline"><strong>六道错孔板 · 70 mm</strong><span>R2　/　万向节</span></div>
+ <iframe title="实际轨迹，鼠标拖动可旋转" id="example" src="viewer/index.html?scene=constricted&amp;method=R2&amp;tick=7&amp;view=total&amp;pair=1"></iframe>
+ <div class="time"><button id="play" title="播放或暂停">▶</button><input type="range" min="0" max="18" step="0.05" value="7" id="scrub" aria-label="示例回放时间"><output id="pos">8 / 19</output><button id="near">近看</button></div>
+ </div>
+</section>
+
+<section id="compare">
+ <div class="section-title"><h2>同场景比较</h2><a href="docs/预注册方案.md">判据与统计口径 ↗</a></div>
+ <div class="card options">
+ <div class="selectors">
+ <label>实验批次<select id="study"></select></label>
+ <label>方法 A<select id="ref"></select></label>
+ <button type="button" id="swap" title="互换两种方法" aria-label="互换两种方法">⇄</button>
+ <label>方法 B<select id="alt"></select></label>
+ <button type="button" id="locate" title="将当前参数写入地址栏">定位链接</button>
+ </div>
+ <p id="question" class="muted"></p>
+ </div>
+ <div id="warning" role="alert" hidden></div>
+ <div id="report" aria-live="polite">
+ <div class="counts" id="totals"></div>
+ <div class="band" id="effect"></div>
+ </div>
+ <p class="foot">抵达要求臂头球心纵深达到 310 mm，已执行动作均通过检查。接触和数值未认证合计为风险，主动停止仍记未抵达。每种方法独立融图，未把隐藏几何输入策略。运动学仿真不提供实物安全保证。</p>
+</section>
+
+<section id="surface">
+ <div class="section-title"><h2>改变障碍数量与净宽</h2><label class="inline">观察量<select id="metric"></select></label></div>
+ <div class="card graph">
+ <div class="legend"><div id="families" class="tabs"></div><div class="swatches"><span class="minus"></span><span id="left-key"></span><span class="plus"></span><span id="right-key"></span></div></div>
+ <div class="plots" id="plots"></div>
+ <div class="info" id="gridInfo"></div>
+ </div>
+</section>
+
+<section id="trials">
+ <div class="section-title"><h2>按回合查证</h2><a id="download" href="#" download>导出当前分组 CSV ↓</a></div>
+ <div class="card drill">
+ <div class="drill-head"><div><h3 id="cellName"></h3><p id="cellSub" class="muted"></p></div><label class="inline">结果<select id="filter"></select></label></div>
+ <div id="ribbon"></div>
+ <div class="cases"><div>
+ <div class="labels"><span>母场景 / 序号</span><span>方法 A</span><span>方法 B</span></div>
+ <div id="items" tabindex="0" aria-label="场景及配对结果"></div>
+ </div><aside>
+ <small>复算命令 · 在 advance 目录执行</small>
+ <h3 id="picked"></h3>
+ <div id="commands"></div>
+ <p id="reason"></p>
+ <div id="gallery"></div>
+ </aside></div>
+ </div>
+ <p class="foot">同一母场景内的多种难度共享几何构造，统计推断按母场景配对。序号自 0 开始，原始压缩文件包含该方法在同一母场景的全部变体。回放中显示的真值图层只用于事后解释。</p>
+</section>
+
+<section id="read">
+ <div class="section-title"><h2>论文与数据</h2><a href="README.md">运行说明 ↗</a></div>
+ <div class="library">
+ <article><h3>实验章节</h3><p>开题公式、对照、改进、盲测和局限</p><div id="chapters"></div></article>
+ <article><h3>方法依据</h3><p>核查数学假设与可引用范围</p><div id="methods"></div></article>
+ <article><h3>当前批次</h3><p>全部方法和配对结果</p><div id="rawlinks"></div></article>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">离线查阅　 /　数据来自本地仿真记录　 /　几何与运动学假设仅供算法检验</div></footer>
+<noscript>离线交互需要浏览器允许本地 JavaScript。亦可直接阅读随附 PDF 和原始 CSV。</noscript>
+<script src="dashboard/index.js"></script>
+<script src="viewer/catalog.js"></script>
+<script src="dashboard/explore.js"></script>
+</body></html>
+

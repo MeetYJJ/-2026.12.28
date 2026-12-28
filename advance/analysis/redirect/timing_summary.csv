@@ -1,0 +1,6 @@
+original,n,groups,states,feasible,states_fixed,broken,at_final,at_initial,last2,last3,rank2,top2,top4,top10,first_other,look,advance,direct,full,forced,alternatives,hits,successes,states_with_action,no_endpoint
+all,43,32,735,43,430,10,10,43,16,18,34,34,37,39,34,43,43,43,43,41567,41665,3477,14957,719,14
+budget,14,10,350,14,171,3,0,14,1,1,11,11,12,13,11,14,14,14,14,17141,17181,641,6229,350,0
+contact,13,10,130,13,124,1,10,13,13,13,12,12,13,13,12,13,13,13,13,8559,8590,2218,4652,130,0
+no_endpoint,14,13,227,14,121,6,0,14,2,4,10,10,10,11,10,14,14,14,14,14422,14442,594,3777,213,14
+path_budget,2,2,28,2,14,0,0,2,0,0,1,1,2,2,1,2,2,2,2,1445,1452,24,299,26,0
